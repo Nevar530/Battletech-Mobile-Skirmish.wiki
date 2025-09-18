@@ -20,4 +20,6 @@
 
 [[FAQ / Troubleshooting]]
 
+[[Contributing & Roadmap]]
+
 [[Credits and License]]
