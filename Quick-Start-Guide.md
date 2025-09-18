@@ -2,11 +2,11 @@ Get into a skirmish in just a few minutes. This guide walks through creating a m
 
 ## 1. Open the App
 
-👉 [Play Now](https://nevar530.github.io/Battletech-Mobile-Skirmish/?utm_source=chatgpt.com)
+👉 [Play Now](https://nevar530.github.io/Battletech-Mobile-Skirmish/?utm_source=[chatgpt.com](https://nevar530.github.io))
 
 Runs directly in your browser — no downloads, no installs.
 
-![App Landing](images/app_home.png)
+![App Landing](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/app_home.png)
 
 ## 2. Create or Load a Map
 
@@ -16,7 +16,7 @@ Or build your own using the terrain, height, and cover tools.
 
 To reuse maps, use Import/Export with JSON files.
 
-![Map Presets](images/map_presets.png)
+![Map Presets](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/map_presets.png)
 
 ➡️ More details: [[Map Editor Guide]]
 
@@ -30,7 +30,7 @@ Click Add to drop the token onto the board.
 
 Tokens can be moved, rotated, and resized.
 
-![Add Mechs](images/add_mechs.png)
+![Add Mechs](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/add_mechs.png)
 
 ➡️ More details: [[Mech and Token Management]]
 
@@ -42,7 +42,7 @@ Both players enter the same three-word room code (e.g., ember orbit fox).
 
 After making moves, click Transmit to sync the board.
 
-![Uplink](images/uplink.png)
+![Uplink](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/uplink.png)
 
 ➡️ More details: [[Online Play]]
 
@@ -56,7 +56,7 @@ Use LOS and Measure tools to check line of sight and range.
 
 Track damage and heat using the integrated Flechs Sheets.
 
-![Skirmish](images/skirmish_in_progress.png)
+![Skirmish](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/skirmish_in_progress.png)
 
 ➡️ More details: [[Line of Sight & Ranging]] and [[Flechs Sheets Integration]]
 
