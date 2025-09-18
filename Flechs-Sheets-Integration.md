@@ -1,0 +1,22 @@
+Keep record sheets docked beside the map.
+
+Open Docks
+
+Click Flechs P1 or Flechs P2 (left/right docks).
+
+Flechs opens in an iframe; pick your mech sheet inside.
+![Flechs Dock](images/flechs_dock.png)
+
+What to track
+
+Armor / Structure, Heat, Ammo, Crits — all in Flechs.
+
+Use two docks (one per side) or just one.
+
+Notes
+
+Optional: you can always use paper sheets instead.
+
+Docks persist state while the session is open.
+
+Next: [[Saving and Loading]]
