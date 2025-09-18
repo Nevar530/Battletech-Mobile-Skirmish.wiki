@@ -1,4 +1,4 @@
-Remote games with zero installs.
+## Remote games with zero installs.
 
 Connect with 3-word codes
 
@@ -8,7 +8,7 @@ Both players enter the same three words (e.g., ember orbit fox).
 
 You’re joined to the same room.
 
-Syncing
+## Syncing
 
 Make your moves, then click Transmit (Send).
 
