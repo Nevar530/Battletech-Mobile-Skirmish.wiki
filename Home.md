@@ -75,31 +75,3 @@ Flechs Sheets
 BattleTech Master Unit List
  – Official unit database.
 ➡️ More in [[Credits and License]].
-
-## 📚 Wiki Navigation
-
-[[Overview]]
-
-[[Getting Started]]
-
-[[Quick Start Guide]]
-
-[[Map Editor Guide]]
-
-[[Mech and Token Management]]
-
-[[Line of Sight & Ranging]]
-
-[[Online Play]]
-
-[[Flechs Sheets Integration]]
-
-[[Saving and Loading]]
-
-[[Configuration and Customization]]
-
-[[Development & Architecture]]
-
-[[FAQ / Troubleshooting]]
-
-[[Credits and License]]
