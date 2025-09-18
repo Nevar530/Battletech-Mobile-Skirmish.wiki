@@ -19,11 +19,11 @@ Net status pill shows who last synced and when.
 (uplink + status screenshot)
 ![Uplink Status](images/uplink_status.png)
 
-Best Practice
+## Best Practice
 
 Stay on Discord/voice. Say your moves, then Transmit.
 
-Troubleshooting
+## Troubleshooting
 
 Codes must match exactly (spacing matters; case doesn’t).
 
