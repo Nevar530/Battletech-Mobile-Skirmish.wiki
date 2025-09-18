@@ -45,8 +45,6 @@ Gato.js integration for automation / rules support.
 
 Scenario builder with objectives and victory conditions.
 
-Deeper Flechs Sheets sync (auto-update from map state).
-
 ## 🛠 Development Status
 
 This is an active project, but still evolving. Expect features to grow over time. Feedback and playtesting help shape where it goes!
