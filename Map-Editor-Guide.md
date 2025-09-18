@@ -1,6 +1,6 @@
 Build maps fast; tweak endlessly.
 
-Terrain, Height, Cover
+## Terrain, Height, Cover
 
 Terrain: Grass, Rock, Water, Sand, Asphalt, Urban, Snow (etc.).
 Paint individually or Fill All.
@@ -15,19 +15,15 @@ Cover (cov): None / Light / Medium / Heavy.
 ![Height](images/height_levels.png)
 ![Cover](images/cover_ring.png)
 
-Presets
+## Presets
 
 Load preset battlefields (e.g., Grasslands, River Valley, City Block, Crater Field).
 
 Presets set size + terrain + height; you can edit after loading.
 ![Preset Example](images/preset_city.png)
 
-Undo/Redo
+## Undo/Redo
 
 Every edit is tracked. Don’t be shy: Ctrl+Z / Ctrl+Y.
-
-Export PNG
-
-Snapshot the current view for sharing.
 
 Next: [[Mech and Token Management]]
