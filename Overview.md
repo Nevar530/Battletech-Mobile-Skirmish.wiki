@@ -1,6 +1,8 @@
-Welcome to B^TTLETECH // Mobile Skirmish — a browser-based hex map + skirmish tool for fast BattleTech games. No boards, dice, or minis required: open the link, load a map, add mechs, and play locally or online.
+# Welcome to B^TTLETECH // Mobile Skirmish
+A browser-based hex map + skirmish tool for fast BattleTech games. No boards, dice, or minis required: open the link, load a map, add mechs, and play locally or online.
 
-# Play: [https://nevar530.github.io/Battletech-Mobile-Skirmish/](https://nevar530.github.io/Battletech-Mobile-Skirmish/?utm_source=chatgpt.com)
+[![Play on GitHub Pages](https://img.shields.io/badge/Play%20Now-GitHub%20Pages-brightgreen?style=for-the-badge)](https://nevar530.github.io/Battletech-Mobile-Skirmish/)
+
 
 ## What it does
 
