@@ -22,8 +22,10 @@ Rename/Delete: from roster item actions.
 
 Center View: focus camera on token.
 
+![Roster](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/roster.png)
+
 (roster panel screenshot)
-![Roster](images/roster.png)
+
 
 ## Teams & Colors
 
