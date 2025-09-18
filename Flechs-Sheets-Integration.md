@@ -5,7 +5,8 @@ Open Docks
 Click Flechs P1 or Flechs P2 (left/right docks).
 
 Flechs opens in an iframe; pick your mech sheet inside.
-![Flechs Dock](images/flechs_dock.png)
+
+![Flechs Dock](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/flechs_dock.png)
 
 ## What to track
 
