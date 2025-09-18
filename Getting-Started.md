@@ -1,26 +1,28 @@
 This is the quickest path to your first skirmish.
 
-Open the app
+## Open the app
 Go to the Play link. (screenshot)
 ![App Home](images/app_home.png)
 
-Load a map
+## Load a map
 Use Presets (left panel) or paint your own. (screenshot)
 ![Presets](images/presets_menu.png)
 
-Add mechs & pilots
+## Add mechs & pilots
 Right panel → enter mech (ID/name), pilot, team → Add.
 ![Add Mech](images/add_mech.png)
 
-(Optional) Online play
+## (Optional) Online play
 Click Uplink → both players enter the same 3 words → Transmit when you finish moves.
 ![Uplink](images/uplink.png)
 
-Play
+## Play
 Use Initiative, Dice, LOS, and Measure tools.
 ![Play](images/ingame_play.png)
 
-Tips
+## For deeper dive go to the [[Quick Start Guide]]
+
+## Tips
 
 Undo/Redo freely while mapping.
 
