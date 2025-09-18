@@ -2,7 +2,9 @@ Welcome to Battletech Mobile Skirmish Wiki
 
 Battletech Mobile Skirmish is a browser-based hex map and skirmish tool designed for quick BattleTech games without the need for physical maps, dice, or minis. Just open the link, load your mechs and maps, and start playing.
 
-## 👉 Play Now: [Battletech Mobile Skirmish](https://nevar530.github.io/Battletech-Mobile-Skirmish/?utm_source=chatgpt.com)
+![BATTLETECH](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/skirmish_in_progress.png)
+
+## [![Play on GitHub Pages](https://img.shields.io/badge/Play%20Now-GitHub%20Pages-brightgreen?style=for-the-badge)](https://nevar530.github.io/Battletech-Mobile-Skirmish/)
 
 # ✨ Features
 ## 🎲 Hex Grid Engine
