@@ -2,7 +2,7 @@ Author: @Nevar530
 
 Site: [https://nevar530.github.io/Battletech-Mobile-Skirmish/](https://nevar530.github.io/Battletech-Mobile-Skirmish/?utm_source=chatgpt.com)
 
-Thanks / Integrations
+## Thanks / Integrations
 
 Flechs Sheets — for stellar digital record sheets.
 
