@@ -1,6 +1,6 @@
 Add, organize, and manipulate units.
 
-Add Mech
+## Add Mech
 
 Mech: enter ID (GRF-1N) or name (Griffin 1N) — auto-assist.
 
@@ -10,7 +10,7 @@ Team: Alpha/Bravo/Clan/Merc… (colorized).
 
 Click Add → token appears on the map.
 
-Token Controls
+## Token Controls
 
 Move: drag to hex.
 
@@ -25,7 +25,7 @@ Center View: focus camera on token.
 (roster panel screenshot)
 ![Roster](images/roster.png)
 
-Teams & Colors
+## Teams & Colors
 
 Predefined teams → clean visuals for sides.
 
