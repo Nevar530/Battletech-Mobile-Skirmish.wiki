@@ -1,6 +1,6 @@
 # Combat Systems and GATOR
 
-![Movement and combat overview](images/wiki/combat-overview.png)  
+![Movement and combat overview](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/combat/overview.png)  
 *Units maneuvering on the map, with LOS and GATOR in use.*
 
 Once your units are on the field, MSS:84 gives you tools to **move**, **aim**, **measure**, and **resolve fire**—while you still run the BattleTech rules.  
@@ -16,7 +16,7 @@ Detailed sheet behavior lives on: **[[Digital Record Sheets]]**
 
 ## 1. Movement and Facing
 
-![Dragging and rotating a mech](images/wiki/combat-move-facing.png)  
+![Dragging and rotating a mech](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/combat/arc-facing.png)  
 *Drag to move; Q/E or on-screen buttons to rotate.*
 
 MSS:84 does **not** enforce movement rules or MP costs. You move units as you would miniatures on a physical map.
@@ -47,7 +47,7 @@ The token’s arc/arrow shows the front firing arc so you can clearly see where 
 
 ## 2. Line of Sight (LoS)
 
-![Line of sight between two mechs](images/wiki/combat-los.png)  
+![Line of sight between two mechs](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/combat/los-lines.png)  
 *LoS ray showing a clear shot vs blocked shot.*
 
 The LoS tool is one of MSS:84’s standout features.
@@ -74,7 +74,7 @@ Use LoS to quickly verify “Can I see them?” before committing to a shot.
 
 ## 3. Measuring Range
 
-![Measuring distance with the ruler tool](images/wiki/combat-measure.png)  
+![Measuring distance with the ruler tool](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/combat/measure-mode.png)  
 *Using the rangefinder to count hexes between units.*
 
 MSS:84 gives you flexible tools to measure distances in hexes.
@@ -107,7 +107,7 @@ Once you know the distance (e.g., 7 hexes), you can determine if that’s:
 
 ## 4. GATOR Overview
 
-![GATOR To-Hit tab](images/wiki/combat-gator-tohit.png)  
+![GATOR To-Hit tab](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/gator/tohit.png)  
 *The GATOR console in To-Hit mode.*
 
 **GATOR** (Gunnery / Attacker / Target / Obstacles / Result) is the combat calculator built into MSS:84.
@@ -131,7 +131,7 @@ GATOR is **transparent math**, not automation:
 
 ## 5. To-Hit Tab – Building the Shot
 
-![To-Hit fields](images/wiki/combat-gator-tohit-fields.png)
+![To-Hit fields](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/gator/to-hit.png)
 
 On the **To-Hit** tab, you plug in all the usual BattleTech factors.
 
@@ -190,7 +190,7 @@ After you confirm a hit, switch to the **Damage** tab.
 
 ## 6. Damage Tab – Location, Crits, and Missiles
 
-![Damage / Hit Resolution tab](images/wiki/combat-gator-damage.png)  
+![Damage / Hit Resolution tab](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/gator/damage.png)  
 *Hit location, crits, and missile clustering all in one place.*
 
 The **Damage** tab guides you through what happens after a hit.
@@ -250,7 +250,7 @@ Apply that damage to the appropriate locations (using location rolls for each gr
 
 ## 7. Applying Results on Record Sheets
 
-![Applying GATOR results to a sheet](images/wiki/combat-sheets.png)  
+![Applying GATOR results to a sheet](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheets/armor-tab.png)  
 *GATOR result on the right, record sheet on the left.*
 
 GATOR tells you what happened. The **record sheets** store the consequences.
