@@ -1,7 +1,7 @@
 # Digital Record Sheets
 *ComStar Technical Archive 84-RS: Authorized for MechWarrior field reference.*
 
-![Record Sheet Overview](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheet/open-sheet.png)  
+![Record Sheet Overview](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheets/open-sheet.png)  
 *Placeholder — full sheet screenshot with armor + heat visible*
 
 MSS:84 includes **fully interactive BattleTech-style record sheets** for every unit on the map.  
@@ -39,7 +39,7 @@ Multiple sheets can be open at once — useful during combat-heavy rounds.
 
 # 2. Armor Tracking
 
-![Armor Section](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheet/armor-tab.png)  
+![Armor Section](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheets/armor-tab.png)  
 *Placeholder — armor boxes partially marked*
 
 The armor grid matches the classic BattleTech layout:
@@ -63,7 +63,7 @@ When a section’s armor reaches zero, move on to structure.
 
 # 3. Internal Structure
 
-![Structure Section](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheet/internals.png)  
+![Structure Section](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheets/internals.png)  
 *Placeholder — internal structure boxes visible*
 
 Internal tracking follows the same logic:
@@ -77,7 +77,7 @@ Internal tracking follows the same logic:
 
 # 4. Heat Management
 
-![Heat Track](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheet/heat.png)  
+![Heat Track](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheets/heat.png)  
 *Placeholder — heat track at ~8–10 heat*
 
 The heat track sits prominently on the sheet.
@@ -99,7 +99,7 @@ Use the built-in 2d6 roller or GATOR for shutdown rolls / ammo explosion checks.
 
 # 5. Weapon & Ammo Tracking
 
-![Ammo Section](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheet/weapons-ammo.png)  
+![Ammo Section](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheets/weapons-ammo.png)  
 *Placeholder — ammo line showing remaining shots*
 
 Ammo-based weapons include:
@@ -126,7 +126,7 @@ Ammo state:
 
 # 6. Critical Hit Diagram
 
-![Crit Section](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheet/crits.png)  
+![Crit Section](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheets/crits.png)  
 *Placeholder — crit table with 1–2 crits marked*
 
 The crit table matches standard locations:
@@ -147,7 +147,7 @@ This keeps sheets fast and flexible.
 
 # 7. Pilot Data & Injuries
 
-![Pilot Section](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheet/pilot-section.png)  
+![Pilot Section](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/sheets/pilot-section.png)  
 *Placeholder — pilot stats with one injury marked*
 
 Pilot block includes:
