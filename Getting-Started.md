@@ -1,6 +1,6 @@
 # Getting Started
 
-![MSS:84 startup screen](images/wiki/getting-started-startup.png)  
+![MSS:84 startup screen](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-startup.png)  
 *The MSS:84 interface on first load.*
 
 MSS:84 launches instantly in any modern browser with no installation or login.  
@@ -26,7 +26,7 @@ You’ll see the main hex map, left-side panels, and a top action bar.
 
 # 2. The Interface at a Glance
 
-![Interface callouts](images/wiki/getting-started-ui-callouts.png)
+![Interface callouts](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-ui-callouts.png)
 
 **Top Bar:**  
 - Import / Export  
@@ -74,7 +74,7 @@ You can find full details in:
 
 # 4. Adding Units to the Map
 
-![Adding a mech](images/wiki/getting-started-add-unit.png)
+![Adding a mech](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-add-unit.png)
 
 There are two ways to add mechs.
 
@@ -120,9 +120,9 @@ More details here:
 
 # 5. Moving Units
 
-![Dragging a mech](images/wiki/getting-started-move-unit.png)
+![Dragging a mech](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-move-unit.png)
 
-Movement is simple—just drag your mech token onto any hex.
+Movement is simple — just drag your mech token onto any hex.
 
 - You can reposition freely to match your tabletop rules.
 - Facing can be adjusted using the rotate controls on the unit.
@@ -133,7 +133,7 @@ MSS:84 does not enforce movement legality; you play the game as written, and the
 
 # 6. Opening and Using Record Sheets
 
-![Record sheet open](images/wiki/getting-started-sheet.png)
+![Record sheet open](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-sheet.png)
 
 Every mech token has a **sheet** built in.
 
@@ -180,7 +180,7 @@ Great for campaigns or pausing mid-game.
 
 # 8. Your First Combat Roll
 
-![Opening GATOR](images/wiki/getting-started-gator.png)
+![Opening GATOR](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-gator.png)
 
 Open **GATOR** in the sidebar.
 
@@ -205,7 +205,7 @@ Combat details are in:
 
 # 9. Playing With a Friend (Online)
 
-![Uplink](images/wiki/getting-started-uplink.png)
+![Uplink](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-uplink.png)
 
 To sync two devices:
 
