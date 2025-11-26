@@ -14,12 +14,6 @@
 
 [[Digital Record Sheets]]
 
-[[Configuration and Customization]]
-
-[[Development & Architecture]]
-
-[[FAQ / Troubleshooting]]
-
 [[Contributing & Roadmap]]
 
 [[Credits and License]]
