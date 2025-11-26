@@ -1,187 +1,31 @@
-# Getting Started
-*A brief operational primer cleared by ComStar Technical Division.*
+Getting Started
 
-![App Load Screen](images/app-load-screen.png)  
-*Placeholder — MSS:84 loading / boot screen*
+Launching the App: To start using MSS:84, simply open the app’s URL in your web browser (on a tablet or computer for best results). Upon launch, you’ll see a brief retro “boot sequence” and then the main interface will appear. There is nothing to install – the app runs in the browser, and after first load it can run offline. Use Chrome, Firefox, or Edge for best compatibility (mobile browsers on tablets work; phone screens are not recommended due to size)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L99-L101)
+.
 
-This page walks you through the essentials so you can begin a match in minutes.  
-No deep rules. No lectures. Just what you need.
+Interface Overview: The MSS:84 interface consists of a central hex map and a few control panels:
 
----
+Top Bar: Contains global controls – Undo/Redo arrows, Zoom In/Out buttons, a Re-center button (to reset the map view), and the “Uplink”/“Transmit” buttons for online play. There is also a toggle to open the left panel (“Map”) and right panel (“Mech”), and an indicator for online sync status.
 
-## Launching MSS:84
-MSS:84 is a **browser app** — open the URL and you’re already in.
+Left Panel (Terrain Tools): This panel (titled Terrain Tools) is where you create or load the battlefield. Here you can paint terrain, adjust heights, add cover, place structures, and load map presets. (See Map Making below for details.)
 
-- No install  
-- No login  
-- Works on desktop, laptop, tablet, and mobile  
-- Fully functional **offline** once loaded
+Right Panel (Mechs & Utilities): This panel is for managing units and other utilities. Here you can add BattleMechs, import lances, manage initiative, roll dice, open the GATOR console, and access Flechs Sheets integration. (See Mech Management below for details.)
 
-When the app opens, you’ll see a short boot sequence and then the Tactical Interface.
+Hex Map Stage: The large central area is the hex grid map where units and terrain appear. You can pan the view by dragging (or with arrow keys) and zoom with the mouse wheel or touch pinch. Hex coordinates and other overlays will appear here as you build the map and play.
 
----
+When you first load the app, the map starts as a blank hex grid. To begin a game, follow these general steps:
 
-## The Interface at a Glance
-![UI Overview](images/ui-overview.png)  
-*Placeholder — Main UI with both panels open*
+Set Up the Map: Open the left Terrain Tools panel (click the “Map” button in the top bar). From here you can paint terrain and elevation, or simply load a predefined preset map to save time. For a quick start, select a preset battlefield from the dropdown (for example, a “Grasslands” or “City Block” layout) which will auto-fill the map with terrain and dimensions. You can also adjust the grid size (number of hex columns/rows) if needed. See Map Making for full details on customizing the map.
 
-MSS:84 uses a **three-part interface**:
+Deploy Units: Next, add some mechs to the map. Open the right Mechs & Utilities panel (click “Mech” in the top bar). In the Add Mech section, you can either type a known mech model (e.g. "GRF-1N" or "Griffin 1N") and click Add Mech, or use the Import button to load a lance JSON file (exported from the TRS:80 app) to add multiple units at once. Each added mech will appear as a token on the hex map (by default at the center of the map) with an associated colored base and label. You can assign a pilot name and a team (Alpha/Bravo/Clan/Merc) before adding, to organize sides. See Mech Management for details on unit adding and importing.
 
-### **1) Battle Map (center)**
-Where all units, terrain, movement, and combat happen.
+Start Playing: With the terrain set and units deployed, you are ready to play. Use the mouse to select and move your mech tokens on the map (drag-and-drop to reposition them hex by hex). Rotate a unit to change its facing by either pressing the Q/E keys (Q = rotate 60° left, E = 60° right) or by clicking the small rotate buttons that appear near a selected token
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L52-L55)
+. You can toggle on helpful overlays: for example, press L or click the LOS icon to display line-of-sight beams, and toggle the ruler icon to enter measuring mode for ranges. When a mech fires or takes damage, open its record sheet (by double-clicking the mech token) to mark off armor boxes, heat, ammo, etc. These tools are explained more in Combat & Sheets.
 
-### **2) Map Tools Panel (left)**
-Tap the **MAP** button in the top bar to reveal tools for:
-- Painting terrain  
-- Setting elevation  
-- Adding cover  
-- Placing structures  
-- Loading preset maps  
+Saving & Resuming: There’s no need to manually save; the app auto-saves your entire game state (map and mechs) in your browser’s storage whenever you make a change
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L70-L76)
+. If you refresh or close and reopen later on the same device, it will reload exactly as you left it with all units and terrain intact. However, you can also explicitly save or load states using the Export and Import buttons (JSON format) in the Mech Roster section – useful for backing up a scenario or transferring it to a different device. To take a snapshot of the map, use the Capture function (camera icon) if available, or simply take a screenshot; the app can also output a PNG of the board.
 
-### **3) Mech / Utility Panel (right)**
-Tap **MECH** to open:
-- Add Mech form  
-- TRS:80 Import  
-- Mech Roster  
-- Dice Roller  
-- GATOR console  
-- Record Sheets
-
-Panels can be opened, collapsed, or left hidden — your choice.
-
----
-
-## Basic Controls
-
-### **Panning the Map**
-- **Mouse:** hold right-click or middle-click  
-- **Touch:** two-finger drag  
-- **Keyboard:** hold **Space** and drag with left-click
-
-### **Zoom**
-- Mouse wheel  
-- Trackpad pinch  
-- Top bar zoom buttons
-
-### **Select Things**
-- Click/tap a hex, a mech, or a structure  
-- Selected mechs show a halo and rotation arrows
-
-### **Rotate Mech Facing**
-- **Q** / **E** keys  
-- Or tap the on-screen rotate arrows
-
-Facing matters in BattleTech — set your angle before you fire.
-
----
-
-## Adding Your First Mech
-![Add Mech Form](images/add-mech-form.png)  
-*Placeholder — right panel “Add Mech” form*
-
-1. Open the **MECH** panel  
-2. Find **Add Mech**  
-3. Type the mech’s name (e.g., “Shadow Hawk” or “SHD-2H”)  
-4. Add pilot name (optional)  
-5. Select a Team color  
-6. Press **Add**
-
-The unit appears on the map. Drag it to any hex.
-
-Add as many as you like — MSS:84 doesn’t limit lance size.
-
----
-
-## Importing a Lance from TRS:80
-If you’ve built a lance in **TRS:80**, you can load it instantly.
-
-1. In TRS:80, click **Export Lance**  
-2. Save the `.json` file  
-3. In MSS:84, open the **MECH** panel  
-4. Press **Import Lance**  
-5. Select your `.json`
-
-All mechs load at once with:
-- Pilot names  
-- Skills  
-- Armor values  
-- Ammo  
-- Heat sinks  
-- Variant data
-
-They spawn in the center; drag them to starting positions.
-
----
-
-## Moving Units
-Movement is freeform (players enforce rules themselves).
-
-- Click and drag a mech to its destination  
-- Rotate with **Q/E**  
-- Use the range indicator: **right-click + drag** to measure hex distance
-
-MSS:84 keeps your moves clean and visual.
-
----
-
-## Opening a Mech’s Record Sheet
-Every unit has an integrated digital sheet.
-
-Ways to open:
-- Double-click the mech token  
-- Click mech → choose **Open Sheet**  
-- Or open via the Mech Roster
-
-Sheets track:
-- Armor  
-- Structure  
-- Heat  
-- Ammo  
-- Critical hits  
-- Pilot damage  
-
-Everything saves automatically.
-
----
-
-## Using the Dice Roller (Quick)
-In the **MECH** panel:
-- Click **Roll 2d6** for initiative, PSRs, scatter checks, etc.  
-- Results appear immediately
-
-For full combat resolution, use **GATOR** (detailed on a later page).
-
----
-
-## Starting a Battle Quickly
-If you want the fastest possible setup:
-
-1. Load a **Preset Map**  
-2. Import a **TRS:80 Lance**  
-3. Rotate and position units  
-4. Open **GATOR**  
-5. Start rolling dice
-
-You’ll be playing in under a minute.
-
----
-
-## Where to Next?
-**→ [Map Editor & Presets](Map-Editor-and-Presets)**  
-Build maps, paint terrain, load templates, and place structures.
-
-**→ [Unit Management](Unit-Management)**  
-Teams, facing, damage tracking, sheets, and roster tools.
-
----
-
-## Image Checklist (Page 2)
-Create these captures when you’re ready:
-
-- `images/app-load-screen.png` — MSS:84 boot screen  
-- `images/ui-overview.png` — Main UI with left & right panels open  
-- `images/add-mech-form.png` — Add Mech panel visible
-
----
-
-*ComStar thanks you for choosing an approved interface. May your engagements be efficient and your heat levels manageable.*
+Once you’re comfortable with the basics, you can explore more advanced features like remote play (Online Play section) and optional tools. The learning curve is gentle – many controls are intuitive (drag to move, click buttons to toggle panels), and a handy Cheat Sheet is provided for quick reference of controls and hotkeys.
