@@ -1,6 +1,6 @@
 # Unit Management
 
-![Mech panel and roster](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/panel-overview.png)  
+![Mech panel and roster](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/add-mech-panel.png)  
 *The Mechs & Utilities panel with units on the map and in the roster.*
 
 With your battlefield ready, the next step is to add and manage your combat units.  
@@ -22,7 +22,7 @@ The panel is organized into:
 
 ## 1. Adding Units Manually
 
-![Add Mech fields](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/add-mech.png)  
+![Add Mech fields](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/add-mech-panel.png)  
 *The Add Mech form: mech, pilot, team.*
 
 At the top of the panel is **Add Mech**, used to drop a single unit onto the map.
@@ -54,7 +54,7 @@ If the mech was recognized from MSS:84’s internal data, its full stats (armor,
 
 ## 2. Importing Forces from TRS:80 (Lance Import)
 
-![TRS:80 import flow](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/import-trs80.png)  
+![TRS:80 import flow](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/import-lance.png)  
 *Example: exporting a lance from TRS:80 and importing into MSS:84.*
 
 MSS:84 integrates with **TRS:80**, the mech-building / lance management tool in the same suite.
@@ -186,7 +186,7 @@ Use it if you like structured turn flow; ignore it if you prefer a looser style.
 
 ## 7. Dice Roller & GATOR Shortcut
 
-![Dice roller and GATOR button](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/dice-gator.png)
+![Dice roller and GATOR button](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/dice-roller.png)
 
 Just below Initiative you’ll find:
 
@@ -206,7 +206,7 @@ GATOR is covered in detail on:
 
 ## 8. Digital Record Sheets (Per-Unit)
 
-![Token and sheet side by side](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/token-sheet.png)  
+![Token and sheet side by side](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/open-sheet.png)  
 *Double-clicking a token opens its sheet.*
 
 Every mech on the map has an attached **digital record sheet**.
