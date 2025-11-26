@@ -20,4 +20,12 @@ Optional: you can always use paper sheets instead.
 
 Docks persist state while the session is open.
 
-Next: [[Saving and Loading]]
+# Where to Next?
+**← [Combat Systems & GATOR](Combat-Systems-and-GATOR)**  
+Attack resolution, modifiers, and heat.
+
+**← [Unit Management](Unit-Management)**  
+If you need to adjust pilots, sheets, or teams.
+
+**Back to:**  
+**→ [Home / Overview](Home-Overview)**
