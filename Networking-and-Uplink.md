@@ -116,7 +116,7 @@ There is an internal **TurnLock** concept in the code, but from the user side it
 
 ## 4. Receiving Updates
 
-![Sync received banner](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/uplink/recieve-banner.png)
+![Sync received banner](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/uplink/receive-banner.png)
 
 When your opponent hits **Transmit**, you don’t have to do anything:
 
