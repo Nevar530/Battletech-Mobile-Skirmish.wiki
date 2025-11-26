@@ -1,6 +1,6 @@
 # Unit Management
 
-![Mech panel and roster](images/wiki/unit-panel-overview.png)  
+![Mech panel and roster](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/unit-panel-overview.png)  
 *The Mechs & Utilities panel with units on the map and in the roster.*
 
 With your battlefield ready, the next step is to add and manage your combat units.  
@@ -22,7 +22,7 @@ The panel is organized into:
 
 ## 1. Adding Units Manually
 
-![Add Mech fields](images/wiki/unit-add-mech.png)  
+![Add Mech fields](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/unit-add-mech.png)  
 *The Add Mech form: mech, pilot, team.*
 
 At the top of the panel is **Add Mech**, used to drop a single unit onto the map.
@@ -54,7 +54,7 @@ If the mech was recognized from MSS:84’s internal data, its full stats (armor,
 
 ## 2. Importing Forces from TRS:80 (Lance Import)
 
-![TRS:80 import flow](images/wiki/unit-import-trs80.png)  
+![TRS:80 import flow](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/unit-import-trs80.png)  
 *Example: exporting a lance from TRS:80 and importing into MSS:84.*
 
 MSS:84 integrates with **TRS:80**, the mech-building / lance management tool in the same suite.
@@ -85,7 +85,7 @@ After import, drag each mech to its desired deployment hex.
 
 ## 3. Mech Roster & Force Export
 
-![Mech Roster list](images/wiki/unit-roster.png)  
+![Mech Roster list](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/unit-roster.png)  
 *The Mech Roster showing all units in play.*
 
 The **Mech Roster** is a scrollable list of all units currently in the game.
@@ -131,7 +131,7 @@ Be sure you really want it gone; this is meant to be a final “out of the game�
 
 ## 5. Teams & Token Colors
 
-![Teams and colors](images/wiki/unit-teams.png)  
+![Teams and colors](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/unit-teams.png)  
 *Example teams: Alpha vs Bravo vs Clan vs Merc.*
 
 Teams in MSS:84 are **visual and organizational**:
@@ -157,7 +157,7 @@ If you need to change a unit’s team, the safest approach is:
 
 ## 6. Initiative Tracking
 
-![Initiative tracker](images/wiki/unit-initiative.png)  
+![Initiative tracker](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/unit-initiative.png)  
 *Initiative tools: Roll All, Next, Clear, and a turn-order list.*
 
 The **Initiative** section helps you follow BattleTech’s turn order without paper.
@@ -186,7 +186,7 @@ Use it if you like structured turn flow; ignore it if you prefer a looser style.
 
 ## 7. Dice Roller & GATOR Shortcut
 
-![Dice roller and GATOR button](images/wiki/unit-dice-gator.png)
+![Dice roller and GATOR button](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/unit-dice-gator.png)
 
 Just below Initiative you’ll find:
 
@@ -206,7 +206,7 @@ GATOR is covered in detail on:
 
 ## 8. Digital Record Sheets (Per-Unit)
 
-![Token and sheet side by side](images/wiki/unit-token-sheet.png)  
+![Token and sheet side by side](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mechs/unit-token-sheet.png)  
 *Double-clicking a token opens its sheet.*
 
 Every mech on the map has an attached **digital record sheet**.
