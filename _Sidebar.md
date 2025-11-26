@@ -2,7 +2,7 @@
 
 [[Getting Started]]
 
-[[Map Editor and Presets]]
+[[Map Editor & Presets]]
 
 [[Mech and Token Management]]
 
