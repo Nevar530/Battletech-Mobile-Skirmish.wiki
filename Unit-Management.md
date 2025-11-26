@@ -127,9 +127,7 @@ MSS:84 does *not* enforce turn logic — it gives you structure without forcing 
 Every unit has a built-in, interactive **Record Sheet**.
 
 ### How to open:
-- Double-click a mech  
-- OR select the mech → click **Open Sheet**  
-- OR open it from the Mech Roster  
+- Open it from the Mech Roster  
 
 ### Sheets include:
 - Full armor diagram  
@@ -150,7 +148,7 @@ Everything saves automatically.
 - Mark crits / pilot injuries  
 - Edit pilot skills (Gunnery/Piloting) if needed  
 
-Sheets sync during online play when a player transmits (Uplink).
+Sheets sync during online play when a player clicks the update button.
 
 ---
 
