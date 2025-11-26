@@ -144,13 +144,14 @@ TRS:80 exports lances as JSON; MSS:84 imports them and puts those mechs on the b
 
 From here, you can dive deeper into:
 
-- **Getting Started** – first launch, basic controls, quick game setup  
-- **Map Making** – terrain, elevation, cover, structures, and presets  
-- **Mech Management** – adding units, teams, imports, record sheets  
-- **Combat & Sheets** – GATOR, damage tracking, heat, crits  
-- **Flechs Integration** – optional embedded record sheets  
-- **Online Play** – room setup, transmit etiquette, sync patterns  
-- **Cheat Sheet** – compact control and hotkey reference  
-- **Contributions & Licensing** – how the project is licensed and how to help
+- **[[Getting Started]]** – first launch, basic controls, quick game setup  
+- **[[Map Editor and Presets]]** – terrain, elevation, cover, structures, and presets  
+- **[[Unit Management]]** – adding units, teams, imports, record sheets  
+- **[[Combat Systems and GATOR]]** – GATOR, damage tracking, heat, crits  
+- **[[Flechs Sheets Integration]]** – optional embedded record sheets  
+- **[[Networking and Uplink]]** – room setup, transmit etiquette, sync patterns  
+- **[[MSS:84 — Quick Reference Cheat Sheet]]** – compact control and hotkey reference  
+- **[[Credits and Licensing]]** – how the project is licensed and how to help  
+
 
 Pick the section that matches what you want to do right now: **build a map**, **drop some mechs**, or **jump straight into a fight.**
