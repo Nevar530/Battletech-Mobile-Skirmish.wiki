@@ -1,219 +1,211 @@
-# MSS:84 — Quick Reference Cheat Sheet
-*A fast, no-nonsense guide for running games in MSS:84.*
+Cheat Sheet
 
----
+When playing MSS:84, keep these quick reference tips in mind. This cheat sheet summarizes common controls, hotkeys, and steps:
 
-# 🔶 Basic Controls
+General UI & Navigation:
 
-### Move the Map
-- **Pan:** Click + drag (desktop) / drag (touch)
-- **Zoom:** Mouse wheel / pinch / on-screen zoom controls
-- **Measure Range:** Use the built-in range / measurement tool (if enabled in the UI)
+Pan Map: Drag with middle-mouse or hold Space and drag with left mouse. Arrow keys also pan the view.
 
-### Interact with Units
-- **Select Unit:** Click/tap the token  
-- **Move Unit:** Drag the token to a new hex  
-- **Change Facing:** Use the on-screen rotate controls on the token or in the unit panel (depending on your build)  
-- **Open Record Sheet:** Double-click / tap the unit, or open from the Mech/Unit roster  
-- **Remove Unit:** Use the delete/remove control (trash icon or unit panel option)
+Zoom: Mouse Wheel up/down to zoom in/out. (- and + keys or = also zoom out/in on keyboard). On touch devices, pinch to zoom.
 
----
+Re-center Map: Press 0 (zero) to re-center the map on the origin (useful if you’ve scrolled far)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L104-L108)
+.
 
-# 🔶 Adding Units
+Fullscreen: Press F to toggle fullscreen mode for the app (immersive view)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L454-L457)
+.
 
-### Add Mech Manually
-1. Open the **MECH** panel  
-2. Find **Add Mech**  
-3. Enter:
-   - Mech model/code (e.g., `GRF-1N`, `Atlas`, etc.)
-   - Pilot name (optional)
-   - Team / color
-4. Click **Add**
+Undo/Redo: Press Ctrl+Z to undo the last terrain/unit placement action, Ctrl+Y to redo. You can also click the Undo/Redo arrow icons on the top bar.
 
-### Import from TRS:80
-1. In **TRS:80**, export your lance as a `.json` file  
-2. In **MSS:84**, open the **MECH** panel  
-3. Click **Import Lance**  
-4. Select the exported file  
+Open/Close Panels: Click the Map button (🛰️ Map) on the top bar to toggle the left Terrain Tools panel. Click Mech (🛠️ Mech) to toggle the right Mechs & Utilities panel
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L154-L162)
+. You can hide panels to see more map, and reopen as needed.
 
-This auto-fills:
-- Armor & internal structure  
-- Pilot name and skills  
-- Weapons & ammo  
-- Heat sinks and movement values  
+Map Editing Tools (Left Panel):
 
----
+Terrain Painting: Select Terrain, Height, or Cover mode under Quick Tools. Then:
 
-# 🔶 Map Editing
+Left-click on a hex to apply that mode (e.g., raise height by +1 each click in Height mode, cycle terrain type in Terrain mode, increase cover in Cover mode).
 
-### Open Map Tools
-- Click the **MAP** button in the top bar
+Right-click applies the secondary function (e.g., lower height by –1, or maybe cycle backwards).
 
-### Paint Terrain
-- In the Map panel, choose **Terrain**
-- Select a terrain type (grass, water, urban, etc.)
-- Click/drag on hexes to paint
+Ctrl + Left-click = Cover mode quick toggle (if not already in cover mode).
 
-### Set Elevation
-- Choose the **Height/Elevation** tool
-- Use the provided UI controls to:
-  - Raise terrain
-  - Lower terrain
-  - Set specific height values
+Ctrl + Right-click = Clear a hex to default.
 
-### Add Cover (Woods)
-- Choose the **Cover/Woods** tool
-- Click hexes to cycle between:
-  - No cover
-  - Light woods
-  - Heavy woods  
-  *(exact options may depend on your build)*
+Quick Paint (Fixed Values): In Quick Paint section, choose specific Terrain type, Height level, Cover level from the dropdowns, then click Paint. Now click or drag across hexes on the map to apply those exact values
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L230-L236)
+. Use Alt+Click on a hex to sample its current terrain/height/cover settings (eyedropper)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L230-L236)
+.
 
-### Place Structures
-- In the Map panel, open **Structures**
-- Select a structure type (building, wall, turret, etc.)
-- Click **Place**, then click on the map to drop it
-- Use the structure controls to move, rotate, or delete
+Clear Terrain: In Quick Paint, the Clear button will reset the selected hexes to Terrain=Grass (or default), Height=0, no cover (it sets your paint values to 0/None and enters paint mode)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/script.js#L1636-L1644)
+. You can also use the dedicated Clear Map button under Grid Settings to wipe the whole map clean
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L328-L336)
+.
 
-### Use Preset Maps
-- In the Map panel, open **Presets / Map Presets**
-- Click a preset name to load a full map layout  
-  > **Note:** Loading a preset replaces the current map. Export first if you want to keep your work.
+Fill Terrain: To fill the entire map with one terrain type (keeping heights and cover unchanged), use the Fill map with dropdown and click fill
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L280-L289)
+. This is great for setting a base terrain.
 
----
+Structures: To place structures, open the Structures section:
 
-# 🔶 Digital Record Sheets
+Select a Type and a Structure from the lists.
 
-### Open a Sheet
-- Double-click a unit on the map  
-  **or** open via the Mech/Unit roster
+Click Place, then click on a hex to drop it
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L251-L260)
+.
 
-### Track Damage
-- Click armor boxes to mark armor loss  
-- Once armor is gone, use internal boxes for structure
+Use Q/E keys (or the rotate buttons) while a structure is selected to rotate it 60°
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L275-L278)
+.
 
-### Heat
-- Adjust the heat track manually at the end of each turn  
-- Use the built-in dice roller or GATOR for shutdown / ammo checks
+To remove a structure, select it and click the trashcan button (or click trash then the structure).
 
-### Ammo
-- Use the ammo controls on the sheet to count down shots
+Toggle between Select/Move and Place modes as needed – only one mode is active at a time.
 
-### Crits
-- Mark crit boxes when critical hits occur  
-- Use the notes area for special effects or house rules
+Grid Settings: Adjust Columns/Rows and hex size then click Regenerate Grid to create a new blank grid of that size
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L320-L328)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L329-L337)
+. (Caution: This erases current terrain.) Use presets for predefined sizes and layouts.
 
-### Pilot
-- Update Gunnery/Piloting if needed  
-- Mark pilot injuries as they happen  
+Labels Overlay: The map automatically shows small labels for height (numbers) and cover (L1, M2, H3 for Light/Med/Heavy) on hexes. Terrain type may show as a letter if applicable. These are automatic; no user toggle needed (aside from turning off panels if you want a cleaner screenshot).
 
-All sheet changes are **saved automatically** and included when you export or transmit game state.
+Mech & Token Controls (Right Panel and Map):
 
----
+Add Mech: Enter Mech name/model, Pilot name (optional), select Team, click Add Mech. Token appears on map
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L354-L362)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L370-L379)
+.
 
-# 🔶 GATOR Combat Console
+Import Mechs: Click Import in the Mech Roster section, choose a JSON file (exported lance). All those units will load onto map
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L117-L125)
+.
 
-### Open GATOR
-- Open the **MECH** panel and select **GATOR** (Combat / Attack console)
+Select Unit: Click a mech token on the map to select it. The selected token is highlighted with a ring.
 
-### GATOR Workflow (High Level)
-1. Select the attacker and target in your head or at the table  
-2. In GATOR, set:
-   - Pilot Gunnery
-   - Attacker movement
-   - Target movement modifier
-   - Terrain/cover modifiers
-   - Range band
-3. Let GATOR calculate the final target number  
-4. Roll the attack inside GATOR  
-5. GATOR provides:
-   - Hit or miss
-   - Hit location
-   - Cluster result (for missiles/shotguns where supported)
-   - Crit chance
+Move Unit: Drag the selected mech token to a new hex.
 
-You then:
-- Apply damage on the unit’s record sheet
-- Mark crits, ammo use, and heat manually
+Rotate Unit: With a unit selected, press Q (turn 60° left) or E (60° right) to change facing
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L52-L55)
+. On touch, tap the on-map rotate ⟲/⟳ buttons that appear near the token.
 
----
+Change Unit Size: Press + or - (keyboard) while a token is selected to scale its size slightly (if needed to differentiate or just visual preference).
 
-# 🔶 Initiative & Quick Rolls
+Change Team Assignment: Press [ or ] (square bracket keys) to cycle the selected unit’s team color designation. This is a quick way to swap a mech to a different team color if you want to reorganize factions on the fly
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L462-L470)
+.
 
-### Initiative
-- Use the built-in dice roller (2d6) or any initiative helper included in your build
-- Apply your tabletop initiative rules manually
+Rename Unit: Select a unit and press Enter to prompt renaming its label, or double-click the unit’s name label on the map. Type a new callsign and press Enter to set it.
 
-### Other Rolls
-Use the dice roller for:
-- Piloting Skill Rolls (PSRs)
-- Ammo explosion checks
-- Consciousness checks
-- Any generic 2d6 roll you need
+Remove Unit: Select a unit and press Delete key to remove it from the map (you will confirm via prompt). This deletes its data and cannot be undone (aside from re-importing or manual undo if immediate).
 
----
+Initiative: In the right panel, click Roll All to assign initiative values to all mechs (displayed as a number under each mech)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/script.js#L50-L58)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/script.js#L62-L70)
+. Use Next ▶ to highlight the next unit in turn (the current active unit’s initiative badge will glow). Clear resets all initiative (removes all badges)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/script.js#L26-L34)
+.
 
-# 🔶 Uplink (Online Play)
+Dice Roller: Click 2d6 button in Dice Roller to roll two six-sided dice. The result appears in the panel.
 
-### Connect
-1. Click **UPLINK** in the top bar  
-2. Enter a **room code** (agreed with your opponent)  
-3. Click **Connect** on both ends
+GATOR Console: Click Open GATOR to open the GATOR attack calculator.
 
-### Transmit State
-- When you’re ready to sync:
-  - Click **Transmit**  
-  - Your current battlefield, units, sheets, and structures are sent to everyone in the room
+On To-Hit tab: fill Gunnery, Attacker Movement, Heat; Target TMM, Target state; Range, Woods, etc. It shows Target Number and success probability
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/modules/gator.js#L150-L159)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/modules/gator.js#L194-L203)
+. Click Roll 2d6 to roll attack; result will show success/fail
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/modules/gator.js#L350-L359)
+.
 
-### When to Transmit (recommended pattern)
-- After all movement is finished  
-- After all attacks are resolved  
-- After updating sheets for that phase  
+On Damage tab: use Location (Front/Rear) for hit location
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/modules/gator.js#L270-L278)
+, Critical Check for crit roll
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/modules/gator.js#L270-L278)
+, and Cluster Roll for missile hits (set launcher size and mods first)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/modules/gator.js#L280-L288)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/modules/gator.js#L291-L299)
+. Read results in the console output.
 
-A simple flow:
+Close GATOR with the X button on its panel when done.
 
-- Player 1 moves → **Transmit**  
-- Player 2 moves → **Transmit**  
-- Resolve combat → update sheets → **Transmit**
+Record Sheets: Double-click a mech token to open its record sheet panel.
 
----
+Update armor/internal values by typing in current values or checking off boxes.
 
-# 🔶 Scenario Export/Import
+Update heat by entering the current heat (the sheet might automatically apply sinks next turn, but track carefully).
 
-### Export
-- Use the **Export / Save Map** control (top bar)
-- This creates a `.json` scenario file that captures:
-  - Terrain
-  - Structures
-  - Units
-  - Record sheet states
+Mark ammo depletion by reducing ammo counts for weapons.
 
-### Import
-- Use the **Import / Load Map** control
-- Choose a previously exported scenario file
-- MSS:84 restores the battlefield as it was
+Record critical hits by marking the affected slot/item (click or check it).
 
----
+Edit pilot info as needed (name, skills) – note gunnery/piloting values on the sheet will affect GATOR if you use the Sheet’s data feed.
 
-# 🔶 Fast Game Setup (60 Seconds)
+The sheet auto-saves after any input; you can close it (it slides away) and reopen anytime. It will remember all changes.
 
-1. Open **MAP** → load a **Preset** map  
-2. Open **MECH** → **Import Lance** from TRS:80 (for each side)  
-3. Drag units to their deployment zones  
-4. Open **GATOR** and the relevant record sheets  
-5. Start rolling dice
+Flechs Sheets Dock: (Optional) Click P1 or P2 in Flechs Sheets section to open an embedded Flechs sheet browser for each player. If blank, click Open to launch the site externally. Use Flechs interface to find or load mech record sheets. (This is just for reference – not synced with the game state.)
 
----
+Combat Workflow:
 
-# 🔶 Quick Reminders
+Move your units as desired (drag tokens, rotate to face).
 
-- Rotate and position units to match firing arcs before shooting  
-- Mark armor, structure, and heat **as soon as it changes**  
-- Use presets + exports to reuse maps and scenarios  
-- Transmit often during online games to keep everyone synced  
-- Export long campaigns as `.json` so you can resume later
+Toggle LOS (L key) to check lines of sight between attacker and target. You can leave LOS on; it updates dynamically.
 
----
+Determine range by toggling Measure (ruler icon) and dragging from attacker to target, or right-click drag between tokens.
 
-*Approved for field distribution by ComStar Tactical Division.*
+Use GATOR: enter mods to get target number, then roll 2d6 in GATOR for each attack.
 
+If hit, use GATOR’s Damage tab to get hit location and cluster results.
+
+Open target’s sheet and apply damage: reduce armor/structure, mark crits, etc.
+
+Mark heat and ammo on firing unit’s sheet as needed.
+
+Proceed to next attack or end of phase.
+
+Use initiative tracker for next turn’s order if needed, and repeat.
+
+Keyboard Shortcuts Summary:
+
+Arrow Keys: Pan map
+
+Mouse Wheel / +/-: Zoom in/out
+
+0 (zero): Re-center map view
+
+F: Toggle fullscreen
+
+Ctrl+Z / Ctrl+Y: Undo / Redo
+
+L: Toggle Line-of-Sight visualization
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L460-L467)
+
+N: Add a new mech (opens Add Mech form or focuses it) – Note: In some versions, N may not automatically open the panel; currently adding via panel is primary.
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L462-L470)
+
+Q/E: Rotate selected unit 60° CCW/CW
+
+[ ] (Bracket keys): Change selected unit’s team (color)
+
++ / -: Scale selected unit’s token size slightly up/down
+
+Enter: When unit selected, open rename prompt (or if sheet open and a field selected, may commit text)
+
+Delete: Remove selected unit
+
+Ctrl+E (or top bar button): Export game state (JSON)
+
+Ctrl+I: Import game state (JSON) – or use top bar import
+
+(No built-in hotkey for Transmit or Uplink – those are manual click only for safety.)
+
+Esc: (If applicable, might close an open modal like the help or sheet, though generally you close with X buttons.)
+
+For a quick in-app guide, click the Help button (question mark icon) on the top bar. It will show a condensed version of controls in a popup (very similar to this cheat sheet)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L452-L460)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L462-L470)
+. Use it anytime to recall a command.
+
+Keep this cheat sheet handy as you play – with these controls, you’ll be able to fluidly operate the MSS:84 virtual tabletop. Good hunting, MechWarrior!
