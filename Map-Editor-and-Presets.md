@@ -158,7 +158,7 @@ Loading a preset **replaces your current map**.
 
 # 5. Grid Settings (Advanced)
 
-![Grid Settings](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/grid-settings.png)  
+![Grid Settings](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/grid-regenerate.png)  
 *Grid size and hex options.*
 
 You can change the shape and size of the battlefield:
