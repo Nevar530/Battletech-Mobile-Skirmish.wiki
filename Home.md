@@ -1,6 +1,6 @@
 # MSS:84 — Overview
 
-![MSS:84 main battlefield view](images/wiki/overview-main-ui.png)  
+![MSS:84 main battlefield view](images/overview/main-ui.png)  
 *Example MSS:84 battlefield with mechs deployed on a hex map.*
 
 **MSS:84 (Mobile Skirmish System)** is a browser-based hex-grid battlefield for playing BattleTech-style engagements on a digital table.  
@@ -39,7 +39,7 @@ You still make the tactical decisions and follow the tabletop rules — MSS:84 j
 
 ### 🔶 Hex Map Editor
 
-![Terrain & elevation tools](images/wiki/overview-map-tools.png)  
+![Terrain & elevation tools](images/map/terrain-tools.png)  
 *Terrain, elevation, and cover tools in the left-hand “Map” panel.*
 
 Design and customize your battlefields:
@@ -56,7 +56,7 @@ Maps are stored as JSON and can be exported/imported or reused in future games. 
 
 ### 🔶 Mech Tokens & Record Sheets
 
-![Mech tokens and sheet side-by-side](images/wiki/overview-mech-and-sheet.png)  
+![Mech tokens and sheet side-by-side](images/mech/add-mech-panel.png)  
 *Mech tokens on the map with a digital record sheet open.*
 
 Manage your forces directly in the app:
@@ -78,7 +78,7 @@ It’s the classic record-sheet experience, just glued directly to your digital 
 
 ### 🔶 Tactical Tools (LOS, Range, GATOR)
 
-![Line-of-sight and range overlay](images/wiki/overview-los-range.png)  
+![Line-of-sight and range overlay](images/combat/los-lines.png)  
 *Line-of-sight and range tools helping line up a shot.*
 
 MSS:84 gives you digital helpers without playing the game for you:
@@ -98,7 +98,7 @@ You keep control of the rules; GATOR just handles the math transparently.
 
 ### 🔶 Online Play (Firebase Uplink)
 
-![Uplink and Transmit controls](images/wiki/overview-uplink.png)  
+![Uplink and Transmit controls](images/uplink/transmit-button.png)  
 *Uplink panel with room code, player name, and Transmit button.*
 
 Play remotely with a friend:
@@ -113,7 +113,7 @@ It’s not “live cursor sharing” — you transmit snapshots at logical momen
 
 ### 🔶 Autosave & Offline Use
 
-![Autosave and offline indicator](images/wiki/overview-offline.png)  
+![Autosave and offline indicator](images/uplink/status-pill.png)  
 *Indicator showing local autosave and offline-ready status.*
 
 MSS:84 is built to **never lose a game because a window closed**:
