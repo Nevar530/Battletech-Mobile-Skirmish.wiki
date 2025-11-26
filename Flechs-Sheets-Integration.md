@@ -16,7 +16,7 @@ Use two docks (one per side) or just one.
 
 ## Notes
 
-Optional: you can always use paper sheets instead.
+Optional: you can always use [[Digital Record Sheets]] or paper sheets instead.
 
 Docks persist state while the session is open.
 
