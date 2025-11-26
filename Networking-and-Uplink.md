@@ -51,8 +51,8 @@ Enter Room Code:
 
 
 Room codes can be:
-- Auto-generated (“word-word-word”)  
-- Anything you agree on (“SteinerMarch22”)  
+- Auto-generated (“word word word”)  
+- Anything you agree on (“Steiner March 22”)  
 - Case-insensitive
 
 ### Step 3 — Connect
@@ -134,17 +134,16 @@ Export the scenario occasionally during long games.
 ### **5. Keep Room Codes Unique**
 Avoid simple room names like "test".  
 Use something like:
-- “ember-orbit-fox” (auto-generated)
-- “skirmish31-jan”
-- “trial-of-possession-d2”
+- “ember orbit fox” (auto-generated)
+- “skirmish 31 jan”
+- “trial of possession”
 
 ---
 
 # 6. Playing Locally (Offline)
 If you’re on the same physical table:
 - You do **not** need Uplink  
-- Use one device as the main board  
-- Or each player uses their own device independently
+- Use one device as the main board
 
 ### MSS:84 works 100% offline
 After first load:
