@@ -1,6 +1,6 @@
 # MSS:84 — Overview
 
-![MSS:84 main battlefield view](/images/overview/main-ui.png)  
+![MSS:84 main battlefield view](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/overview/main-ui.png)  
 *Example MSS:84 battlefield with mechs deployed on a hex map.*
 
 **MSS:84 (Mobile Skirmish System)** is a browser-based hex-grid battlefield for playing BattleTech-style engagements on a digital table.  
@@ -29,7 +29,7 @@ MSS:84 recreates the feel of a classic BattleTech tabletop:
 - A **multi-layer hex grid** for terrain, elevation, cover, and structures.  
 - **Tokens** for each unit with facing, firing arcs, and status.  
 - **Digital record sheets** to track armor, structure, ammo, heat, and crits.  
-- Optional **online sync** so two players can share the same battlefield from different machines.  
+- Optional **online sync** so two players can share the same battlefield from different machines.
 
 You still make the tactical decisions and follow the tabletop rules — MSS:84 just removes the bookkeeping pain.
 
@@ -39,111 +39,105 @@ You still make the tactical decisions and follow the tabletop rules — MSS:84 j
 
 ### 🔶 Hex Map Editor
 
-![Terrain & elevation tools](/images/map/terrain-tools.png)  
+![Terrain & elevation tools](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/terrain-tools.png)  
 *Terrain, elevation, and cover tools in the left-hand “Map” panel.*
 
 Design and customize your battlefields:
 
-- Paint **terrain types** on each hex.
-- Adjust **elevation** for hills, ridges, and valleys.
-- Mark **cover** (light/medium/heavy).
-- Place **structures** such as buildings or walls.
-- Load **preset maps** for fast setup.
+- Paint **terrain types** (grass, water, urban, etc.)  
+- Adjust **elevation levels**  
+- Mark **cover** (woods: light/medium/heavy)  
+- Place **structures** like buildings, walls, and fortifications  
+- Load **preset maps** for fast setup  
 
-Maps are stored as JSON and can be exported/imported for reuse.
+Maps can be exported, imported, reused, and shared.
 
 ---
 
 ### 🔶 Mech Tokens & Record Sheets
 
-![Mech tokens and sheet side-by-side](/images/mechs/add-mech-panel.png)  
+![Mech tokens and sheet side-by-side](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/mech/add-mech-panel.png)  
 *Mech tokens on the map with a digital record sheet open.*
 
-Manage your forces directly in the app:
+Manage your forces:
 
-- Add mechs manually or import full lances from JSON / TRS:80.
-- Each token has model, pilot, team color, facing, and firing arc.
-- Double-click a token to open its **record sheet**:
-  - Armor & internal structure  
+- Add mechs manually or import via JSON / TRS:80  
+- Tokens include:
+  - Model & pilot name  
+  - Team color (Alpha, Bravo, Clan, Merc)  
+  - Facing & firing arc  
+- Double-click to open **digital record sheets** for:
+  - Armor & internals  
   - Weapons & ammo  
-  - Heat & sinks  
-  - Crit tracking  
-
-It’s the classic sheet experience, now inside the app.
+  - Heat & heat sinks  
+  - Critical hits and notes  
 
 ---
 
 ### 🔶 Tactical Tools (LOS, Range, GATOR)
 
-![Line-of-sight and range overlay](/images/combat/los-lines.png)  
-*Line-of-sight and range tools assisting shot placement.*
+![Line-of-sight and range overlay](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/combat/los-lines.png)  
+*Line-of-sight and range tools helping line up a shot.*
 
-Tools included:
+Includes:
 
-- **LOS rays** checked against terrain and structures  
-- **Range measuring**  
-- **Dice roller**  
+- Line-of-sight visualization  
+- Range measuring & overlays  
+- Dice roller  
 - **GATOR console** for:
   - To-hit  
   - Location rolls  
   - Critical checks  
-  - Missile cluster resolution  
-
-GATOR handles the math; you keep the strategy.
+  - Missile clustering  
 
 ---
 
 ### 🔶 Online Play (Firebase Uplink)
 
-![Uplink and Transmit controls](/images/uplink/transmit-button.png)  
-*Uplink panel with room code and transmit button.*
+![Uplink and Transmit controls](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/uplink/transmit-button.png)  
+*Uplink panel with room code and Transmit button.*
 
 Play remotely:
 
-- Both players join with the same **room code**
-- Hit **Transmit** to sync full game state  
-- Coordinate via Discord/voice chat
-
-It’s intentionally snapshot-based — avoiding messy simultaneous edits.
+- Join a room code  
+- Press **Transmit** to sync your full game state  
+- Communicate via Discord/voice  
+- Snapshot-style sync keeps turns clean and conflict-free  
 
 ---
 
 ### 🔶 Autosave & Offline Use
 
-![Autosave and offline indicator](/images/uplink/status-pill.png)  
-*Local autosave and offline-ready indicator.*
+![Autosave and offline indicator](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/uplink/status-pill.png)  
+*Indicator showing autosave and offline-ready status.*
 
-MSS:84 protects your game:
-
-- Full autosave to LocalStorage  
-- Offline-capable via Service Worker  
-- Export or import game state as JSON  
-- Export map as an image  
-
-Close the tab — come back later exactly where you left off.
+- Autosaves on nearly every action  
+- Offline-capable after first load  
+- Export/import whole scenarios  
+- Capture maps as images  
 
 ---
 
 ## Where MSS:84 Fits in the Suite
 
-- **TRS:80** – mech builder & record sheet generator  
-- **MSS:84** – playable battlefield engine  
+MSS:84 works alongside:
 
-TRS:80 exports → MSS:84 imports → Ready to fight.
+- **TRS:80** — lance builder & sheet generator  
+- **MSS:84** — tactical skirmish engine  
+
+Build in TRS:80 → Fight in MSS:84.
 
 ---
 
 ## What’s Next in the Wiki
 
-From here, you can dive deeper into:
+- **[[Getting Started]]**  
+- **[[Map Editor and Presets]]**  
+- **[[Unit Management]]**  
+- **[[Combat Systems and GATOR]]**  
+- **[[Flechs Sheets Integration]]**  
+- **[[Networking and Uplink]]**  
+- **[[MSS:84 — Quick Reference Cheat Sheet]]**  
+- **[[Credits and Licensing]]**
 
-- **[[Getting Started]]** – first launch, basic controls, quick game setup  
-- **[[Map Editor and Presets]]** – terrain, elevation, cover, structures, and presets  
-- **[[Unit Management]]** – adding units, teams, imports, record sheets  
-- **[[Combat Systems and GATOR]]** – GATOR, damage tracking, heat, crits  
-- **[[Flechs Sheets Integration]]** – optional embedded record sheets  
-- **[[Networking and Uplink]]** – room setup, transmit etiquette, sync patterns  
-- **[[MSS:84 — Quick Reference Cheat Sheet]]** – control & hotkey summary  
-- **[[Credits and Licensing]]** – licensing, thanks, and contributions  
-
-Choose what you want to do next: **build a map**, **add mechs**, or **start a battle.**
+Pick what you want to do next: build a map, drop some mechs, or jump right into combat.
