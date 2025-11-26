@@ -6,7 +6,7 @@
 
 [[Unit Management]]
 
-[[Combat Systems & GATOR]]
+[[Combat Systems and GATOR]]
 
 [[Online Play]]
 
