@@ -1,4 +1,4 @@
-# Combat Systems & GATOR
+# Combat Systems and GATOR
 *Certified by ComStar Division of Applied Ballistics & Simulated Engagements.*
 
 ![Combat Overview](images/combat-overview.png)  
