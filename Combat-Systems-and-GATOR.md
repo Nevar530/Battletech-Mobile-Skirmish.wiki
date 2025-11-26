@@ -16,7 +16,7 @@ Detailed sheet behavior lives on: **[[Digital Record Sheets]]**
 
 ## 1. Movement and Facing
 
-![Dragging and rotating a mech](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/combat/arc-facing.png)  
+![Dragging and rotating a mech](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/combat/arc-facings.png)  
 *Drag to move; Q/E or on-screen buttons to rotate.*
 
 MSS:84 does **not** enforce movement rules or MP costs. You move units as you would miniatures on a physical map.
