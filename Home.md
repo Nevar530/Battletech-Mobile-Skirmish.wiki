@@ -1,143 +1,34 @@
-# MSS:84 — Mobile Skirmish System
-*A ComStar Field Operations Approved Interface*  
-*(Revision 84-MSS / Tactical Deployment Layer)*
+MSS:84 (Mobile Skirmish System) Wiki
+Overview
 
-![MSS84 Main Interface](images/mss84-main-ui.png)  
-*Placeholder — main UI overview screenshot*
+MSS:84 is a browser-based hex-grid skirmish terminal for playing BattleTech tabletop battles on a digital map. It runs entirely in the web browser (Chrome, Firefox, Edge) with no installation or login required, and even works offline after the first load
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L5-L7)
+. The app recreates classic BattleTech tactical combat on a hexagonal grid, handling movement, line-of-sight, damage tracking, and even networked play – all while preserving the pen-and-paper feel of the game
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L13-L15)
+. Simply put: no physical dice or maps needed – just deploy your units and play, anywhere!
 
----
+Key Features:
 
-## What Is MSS:84?
-**MSS:84 (Mobile Skirmish System)** is a browser-based BattleTech tactical interface designed for fast, clean, table-ready skirmishes.  
-No installs. No accounts. No fuss.
+Hex Map Editor: Design and customize battlefields with editable terrain types, adjustable elevation levels, and cover (e.g. woods) on each hex. You can also place structures like buildings or walls, or load preset maps for quick setup.
 
-If you can open a webpage, you can run a battle.
+Mech Tokens & Record Sheets: Add BattleMech units as tokens on the map, either manually or via import. Each unit has an integrated record sheet in-app that tracks its armor, internal structure, weapons ammo, heat level, critical hits, and pilot info
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L77-L81)
+. Rotate units to set facing, move them by drag-and-drop, and manage their status just as you would on paper.
 
-MSS:84 provides:
-- A **hex-grid battle map** with full terrain editing  
-- **Token-based units** with facing, movement, and team colors  
-- **Integrated digital record sheets**  
-- **GATOR attack console** for automated hit rolls  
-- **Local or online multiplayer** via Firebase Uplink  
-- **TRS:80 integration** for instantly importing your lances  
+Tactical Tools: Toggle visual aids such as line-of-sight rays to check visibility, fire arcs, and range overlays to measure distances
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L57-L60)
+. A built-in dice roller and the GATOR console (Gunnery/Attacker/Target/Obstacles/Result) handle attack rolls, hit locations, criticals, and missile clustering digitally, replacing physical dice rolls with transparent calculations
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L83-L89)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/modules/gator.js#L270-L278)
+.
 
-Everything persists locally — meaning if you refresh or close the browser, your battlefield is still there when you return.
+Online Play (Firebase Uplink): Play remotely with a friend by connecting to a shared room code. One player’s “Transmit” will send the entire game state to the other, synchronizing the board in real-time
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L63-L66)
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L141-L147)
+. No account needed – the app uses a secure cloud database in the background. (Voice chat or Discord is recommended alongside for coordination.)
 
----
+Autosave & Offline Use: The game automatically saves your state locally whenever you place or move something, so you can refresh or return later and resume exactly where you left off. You can also export your battle as a JSON file, or even capture the map as an image. A built-in service worker caches the app so that all features work offline
+[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L70-L76)
+.
 
-## Core Features
-### **⚙ Tactical Map Editor**
-Build a battlefield from scratch or load a preset:
-- Terrain types (grass, water, asphalt, rubble)
-- Elevation layers
-- Cover (woods)
-- Structures and objectives
-- Neoprene & paper map templates  
-- Full undo/redo
-
-![Map Editor](images/map-editor-overview.png)  
-*Placeholder — map tools panel open*
-
----
-
-### **🤖 Unit Tokens & Lance Deployment**
-Add units manually or import directly from **TRS:80**:
-- Auto-loaded mech data (model, pilot, skills, armor)
-- Facing & rotation controls  
-- Team color assignment  
-- Drag-and-drop placement  
-
-A full Mech Roster keeps everything organized.
-
-![Mech Tokens](images/unit-tokens-example.png)  
-*Placeholder — units deployed on map*
-
----
-
-### **📄 Digital Record Sheets**
-Every mech has a built-in record sheet:
-- Armor & internal structure  
-- Heat scale  
-- Ammo tracking  
-- Critical hits  
-- Pilot injuries  
-- Always saved, always up to date
-
-No more paper sheets.  
-No lost pencil marks.
-
----
-
-### **🎯 GATOR Combat Console**
-The GATOR module handles:
-- To-hit calculation  
-- Movement modifiers  
-- Terrain modifiers  
-- Attack rolls  
-- Hit location  
-- Cluster hits  
-- Crit checks  
-
-Perfect for remote games or fast skirmishes.
-
-![GATOR Console](images/gator-console.png)  
-*Placeholder — GATOR visible with example attack*
-
----
-
-### **🌐 Networking / Firebase Uplink**
-Want remote multiplayer?  
-MSS:84 uses simple room codes — no logins, no hosting, no IP addresses.
-
-- Enter a shared code  
-- One player transmits the battlefield  
-- Both instances sync  
-- Continue transmitting as turns progress  
-
-Lightweight, stable, and easy to use.
-
----
-
-## Who Is This For?
-MSS:84 is designed for:
-- **Players running tabletop games**, both in-person and remote  
-- **Newcomers** who just want to move units and track damage easily  
-- **Veterans** who prefer not to juggle paper sheets  
-- **Parents introducing BattleTech to their kids**  
-- **Anyone wanting a clean, fast tool** without feeling like they’re taking a class
-
-You don’t need to know code.  
-You don’t need to know GitHub.  
-Just load the page and play.
-
----
-
-## Where to Go Next
-**→ [Getting Started](Getting-Started)**  
-Learn how to load the app, pan the map, deploy mechs, and import from TRS:80.
-
-**→ [Map Editor & Presets](Map-Editor-and-Presets)**  
-Everything about terrain, structures, and building maps.
-
-**→ [Unit Management](Unit-Management)**  
-Adding mechs, rotations, switching teams, tracking armor & heat.
-
-**→ [Combat Systems & GATOR](Combat-Systems-and-GATOR)**  
-Attack rolls, modifiers, heat rules, and digital record sheets.
-
-**→ [Networking / Online Play](Networking-and-Uplink)**  
-How to play remotely using Firebase Uplink.
-
----
-
-## Image Checklist (Page 1)
-Save these when creating screenshots:
-- `images/mss84-main-ui.png` — Full UI with map + panels  
-- `images/map-editor-overview.png` — Map tools panel open  
-- `images/unit-tokens-example.png` — Several mechs on the map  
-- `images/gator-console.png` — GATOR console active  
-
----
-
-*This interface has been cleared for field use by ComStar Technical Division.*  
-*Unauthorized distribution to the Draconis Combine is… discouraged.*
+MSS:84 is a fan-built project designed to be modular and extensible, but for the player it feels like a cohesive virtual game board. In the sections below, you’ll learn how to get started with creating a scenario, managing your units, resolving combat, and more.
