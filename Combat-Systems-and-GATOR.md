@@ -107,7 +107,7 @@ Once you know the distance (e.g., 7 hexes), you can determine if that’s:
 
 ## 4. GATOR Overview
 
-![GATOR To-Hit tab](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/gator/tohit.png)  
+![GATOR To-Hit tab](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/gator/to-hit.png)  
 *The GATOR console in To-Hit mode.*
 
 **GATOR** (Gunnery / Attacker / Target / Obstacles / Result) is the combat calculator built into MSS:84.
@@ -131,7 +131,7 @@ GATOR is **transparent math**, not automation:
 
 ## 5. To-Hit Tab – Building the Shot
 
-![To-Hit fields](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/gator/to-hit.png)
+![To-Hit fields](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/gator/damage.png)
 
 On the **To-Hit** tab, you plug in all the usual BattleTech factors.
 
@@ -190,7 +190,7 @@ After you confirm a hit, switch to the **Damage** tab.
 
 ## 6. Damage Tab – Location, Crits, and Missiles
 
-![Damage / Hit Resolution tab](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/gator/damage.png)  
+![Damage / Hit Resolution tab](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/gator/missles.png)  
 *Hit location, crits, and missile clustering all in one place.*
 
 The **Damage** tab guides you through what happens after a hit.
