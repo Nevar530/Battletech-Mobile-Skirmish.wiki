@@ -1,31 +1,235 @@
-Getting Started
+# Getting Started
 
-Launching the App: To start using MSS:84, simply open the app’s URL in your web browser (on a tablet or computer for best results). Upon launch, you’ll see a brief retro “boot sequence” and then the main interface will appear. There is nothing to install – the app runs in the browser, and after first load it can run offline. Use Chrome, Firefox, or Edge for best compatibility (mobile browsers on tablets work; phone screens are not recommended due to size)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L99-L101)
-.
+![MSS:84 startup screen](images/wiki/getting-started-startup.png)  
+*The MSS:84 interface on first load.*
 
-Interface Overview: The MSS:84 interface consists of a central hex map and a few control panels:
+MSS:84 launches instantly in any modern browser with no installation or login.  
+This page walks you through your **first 5 minutes** using the app: loading the interface, adding units, making your first moves, and saving your scenario.
 
-Top Bar: Contains global controls – Undo/Redo arrows, Zoom In/Out buttons, a Re-center button (to reset the map view), and the “Uplink”/“Transmit” buttons for online play. There is also a toggle to open the left panel (“Map”) and right panel (“Mech”), and an indicator for online sync status.
+Use it as a quick onboarding guide before diving into the full feature pages.
 
-Left Panel (Terrain Tools): This panel (titled Terrain Tools) is where you create or load the battlefield. Here you can paint terrain, adjust heights, add cover, place structures, and load map presets. (See Map Making below for details.)
+---
 
-Right Panel (Mechs & Utilities): This panel is for managing units and other utilities. Here you can add BattleMechs, import lances, manage initiative, roll dice, open the GATOR console, and access Flechs Sheets integration. (See Mech Management below for details.)
+# 1. Opening the App
 
-Hex Map Stage: The large central area is the hex grid map where units and terrain appear. You can pan the view by dragging (or with arrow keys) and zoom with the mouse wheel or touch pinch. Hex coordinates and other overlays will appear here as you build the map and play.
+Open MSS:84 in your browser:
 
-When you first load the app, the map starts as a blank hex grid. To begin a game, follow these general steps:
+- Chrome  
+- Firefox  
+- Edge  
+- (Safari works, but Chrome/Firefox are recommended)
 
-Set Up the Map: Open the left Terrain Tools panel (click the “Map” button in the top bar). From here you can paint terrain and elevation, or simply load a predefined preset map to save time. For a quick start, select a preset battlefield from the dropdown (for example, a “Grasslands” or “City Block” layout) which will auto-fill the map with terrain and dimensions. You can also adjust the grid size (number of hex columns/rows) if needed. See Map Making for full details on customizing the map.
+Once loaded the first time, the app can be used **fully offline** thanks to a built-in service worker.  
+You’ll see the main hex map, left-side panels, and a top action bar.
 
-Deploy Units: Next, add some mechs to the map. Open the right Mechs & Utilities panel (click “Mech” in the top bar). In the Add Mech section, you can either type a known mech model (e.g. "GRF-1N" or "Griffin 1N") and click Add Mech, or use the Import button to load a lance JSON file (exported from the TRS:80 app) to add multiple units at once. Each added mech will appear as a token on the hex map (by default at the center of the map) with an associated colored base and label. You can assign a pilot name and a team (Alpha/Bravo/Clan/Merc) before adding, to organize sides. See Mech Management for details on unit adding and importing.
+---
 
-Start Playing: With the terrain set and units deployed, you are ready to play. Use the mouse to select and move your mech tokens on the map (drag-and-drop to reposition them hex by hex). Rotate a unit to change its facing by either pressing the Q/E keys (Q = rotate 60° left, E = 60° right) or by clicking the small rotate buttons that appear near a selected token
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L52-L55)
-. You can toggle on helpful overlays: for example, press L or click the LOS icon to display line-of-sight beams, and toggle the ruler icon to enter measuring mode for ranges. When a mech fires or takes damage, open its record sheet (by double-clicking the mech token) to mark off armor boxes, heat, ammo, etc. These tools are explained more in Combat & Sheets.
+# 2. The Interface at a Glance
 
-Saving & Resuming: There’s no need to manually save; the app auto-saves your entire game state (map and mechs) in your browser’s storage whenever you make a change
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L70-L76)
-. If you refresh or close and reopen later on the same device, it will reload exactly as you left it with all units and terrain intact. However, you can also explicitly save or load states using the Export and Import buttons (JSON format) in the Mech Roster section – useful for backing up a scenario or transferring it to a different device. To take a snapshot of the map, use the Capture function (camera icon) if available, or simply take a screenshot; the app can also output a PNG of the board.
+![Interface callouts](images/wiki/getting-started-ui-callouts.png)
 
-Once you’re comfortable with the basics, you can explore more advanced features like remote play (Online Play section) and optional tools. The learning curve is gentle – many controls are intuitive (drag to move, click buttons to toggle panels), and a handy Cheat Sheet is provided for quick reference of controls and hotkeys.
+**Top Bar:**  
+- Import / Export  
+- Map Tools  
+- Uplink (for online play)  
+- Save / Load  
+- Settings & Style toggles
+
+**Left Sidebar Tabs:**  
+- **MAP** — Terrain, elevation, cover, structures, presets  
+- **MECH** — Add units manually or import lances  
+- **SHEET** — View and adjust selected unit’s record sheet  
+- **GATOR** — Combat calculations, dice rolls, clusters, crits
+
+**Main Area:**  
+- Hex grid battlefield (where units are placed and moved)
+
+---
+
+# 3. Starting a New Scenario
+
+### Option A — Use a Preset Map
+1. Open the **MAP** tab.  
+2. Scroll to **Presets / Map Presets**.  
+3. Click a preset to instantly load a ready-to-play battlefield.
+
+You can always edit terrain or structures afterward.
+
+---
+
+### Option B — Build from Scratch
+If you prefer to make your own map:
+
+1. Click **MAP** in the sidebar.  
+2. Use tools for:
+   - **Terrain** (grass, water, urban, lava, etc.)  
+   - **Elevation** (raise/lower terrain)  
+   - **Cover** (woods/rough/obstacles)  
+   - **Structures** (buildings, walls, etc.)
+
+You can find full details in:  
+**[[Map Editor and Presets]]**
+
+---
+
+# 4. Adding Units to the Map
+
+![Adding a mech](images/wiki/getting-started-add-unit.png)
+
+There are two ways to add mechs.
+
+---
+
+### A) Add Units Manually
+
+1. Open the **MECH** tab.  
+2. Click **Add Mech**.  
+3. Enter:
+   - Mech name/model  
+   - Pilot name  
+   - Team/Color  
+4. Click **Add** to place it on the map.  
+5. Drag it to your desired deployment hex.
+
+Great for quick skirmishes or house rules.
+
+---
+
+### B) Import a Lance (JSON or TRS:80)
+
+1. Open the **MECH** tab.  
+2. Click **Import Lance**.  
+3. Select a `.json` file exported from:
+   - TRS:80  
+   - Flechs  
+   - MSS:84 itself  
+4. All mechs appear instantly with:
+   - Armor  
+   - Internal structure  
+   - Heat sinks  
+   - Weapons  
+   - Ammo  
+   - Pilot skills  
+
+Your force is now battle-ready.
+
+More details here:  
+**[[Unit Management]]**
+
+---
+
+# 5. Moving Units
+
+![Dragging a mech](images/wiki/getting-started-move-unit.png)
+
+Movement is simple—just drag your mech token onto any hex.
+
+- You can reposition freely to match your tabletop rules.
+- Facing can be adjusted using the rotate controls on the unit.
+
+MSS:84 does not enforce movement legality; you play the game as written, and the app handles tracking/visualization.
+
+---
+
+# 6. Opening and Using Record Sheets
+
+![Record sheet open](images/wiki/getting-started-sheet.png)
+
+Every mech token has a **sheet** built in.
+
+To open:
+- Double-click a unit  
+**or**  
+- Select the unit → open **SHEET** tab
+
+Record sheets track:
+- Armor & internals  
+- Heat  
+- Ammo  
+- Criticals  
+- Pilot status  
+
+These update instantly and autosave throughout your session.
+
+Full details:  
+**[[Digital Record Sheets]]**
+
+---
+
+# 7. Saving and Loading Games
+
+MSS:84 saves your battlefield automatically in local storage.
+
+You can also:
+
+### **Export Scenario**
+- Saves a full `.json` with everything:
+  - Terrain  
+  - Structures  
+  - Units  
+  - Record sheets  
+  - Colors  
+  - Positions  
+
+### **Import Scenario**
+- Opens any saved battle exactly as it was.
+
+Great for campaigns or pausing mid-game.
+
+---
+
+# 8. Your First Combat Roll
+
+![Opening GATOR](images/wiki/getting-started-gator.png)
+
+Open **GATOR** in the sidebar.
+
+1. Set Gunnery  
+2. Add attacker/defender movement  
+3. Add terrain modifiers  
+4. Select range  
+5. Press **ROLL**
+
+GATOR outputs:
+- Hit/Miss  
+- Hit location  
+- Cluster rolls  
+- Crit confirmation rolls  
+
+You apply all results to the mech’s sheet.
+
+Combat details are in:  
+**[[Combat Systems and GATOR]]**
+
+---
+
+# 9. Playing With a Friend (Online)
+
+![Uplink](images/wiki/getting-started-uplink.png)
+
+To sync two devices:
+
+1. Click **UPLINK** (top bar).  
+2. Enter a room code.  
+3. Connect both devices.  
+4. Press **Transmit** to send the full game state.
+
+Use voice chat (Discord/phone) to coordinate turns.
+
+More guidance:  
+**[[Networking and Uplink]]**
+
+---
+
+# 10. Next Steps
+
+Now that you know the basics, explore the deeper tools:
+
+- Build custom battlefields → **[[Map Editor and Presets]]**  
+- Manage forces and imports → **[[Unit Management]]**  
+- Track damage and heat → **[[Digital Record Sheets]]**  
+- Resolve combat smoothly → **[[Combat Systems and GATOR]]**  
+- Play online → **[[Networking and Uplink]]**
+
+If you want an instant refresher, jump to:  
+**[[MSS:84 — Quick Reference Cheat Sheet]]**
