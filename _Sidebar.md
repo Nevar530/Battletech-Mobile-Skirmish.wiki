@@ -8,7 +8,7 @@
 
 [[Combat Systems and GATOR]]
 
-[[Online Play]]
+[[Networking and Uplink]]
 
 [[Flechs Sheets Integration]]
 
