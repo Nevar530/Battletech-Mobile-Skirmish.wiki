@@ -1,6 +1,6 @@
 # Getting Started
 
-![MSS:84 startup screen](images/getting-started/first-launch.png)  
+![MSS:84 startup screen](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/getting-started/first-launch.png)  
 *The MSS:84 interface on first load.*
 
 MSS:84 launches instantly in any modern browser with no installation or login.  
@@ -26,7 +26,7 @@ You’ll see the main hex map, side panels, and a top action bar.
 
 # 2. The Interface at a Glance
 
-![Interface callouts](images/getting-started/panels-highlight.png)
+![Interface callouts](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/getting-started/panels-highlight.png)
 
 **Top Bar:**  
 - Import / Export  
@@ -59,7 +59,7 @@ You can always edit terrain or structures afterward.
 
 ### Option B — Build from Scratch
 
-![Grid and map settings](images/getting-started/grid-settings.png)
+![Grid and map settings](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/getting-started/grid-settings.png)
 
 If you prefer to make your own map:
 
@@ -77,7 +77,7 @@ You can find full details in:
 
 # 4. Adding Units to the Map
 
-![Adding a mech](images/getting-started/add-mech.png)
+![Adding a mech](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/getting-started/add-mech.png)
 
 There are two ways to add mechs.
 
@@ -156,7 +156,7 @@ Full details:
 
 # 7. Saving and Loading Games
 
-![Import / Export controls](images/getting-started/import-export.png)
+![Import / Export controls](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/getting-started/import-export.png)
 
 MSS:84 saves your battlefield automatically in local storage.
 
