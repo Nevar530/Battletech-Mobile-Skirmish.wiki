@@ -1,64 +1,279 @@
-Online Play (Firebase Uplink)
+# Networking and Uplink
 
-MSS:84 offers a way to play your game in real-time with a remote opponent using the Firebase Uplink feature. This allows two (or more) players to synchronize their game state over the internet without any server setup on your part. It uses Google Firebase Firestore under the hood to pass data. Here’s how to use the Uplink for online play:
+![Uplink panel and status](images/wiki/net-uplink-panel.png)  
+*The UPLINK dialog with room code, player name, and status pill.*
 
-Joining a Room: On the top bar of the app, click the UPLINK button. The first time you click it in a session, it will prompt you to enter a room code. A room code is simply an identifier for your game session – you and your opponent will use the same code to connect to each other
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L607-L615)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L617-L620)
-. The code can be anything, but the app suggests using three random words for uniqueness (for example, the prompt shows an example like "ember orbit fox"). You can make up your own combination (e.g., “red-planet-axeman”) – it’s not case sensitive. Type in a code and confirm. Next, the app will ask for Your name – enter a short name or handle that will identify you as a player (this is the name that will tag your transmissions so the other person knows who sent a given update)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L607-L615)
-. If you leave it blank, it will default to something like “Player” or use your last used name.
+MSS:84 includes a built-in **Firebase Uplink** system so you can play BattleTech remotely with a friend—no server setup, no accounts, just a shared room code.
 
-Once you input these, MSS:84 will connect to the room. If successful, you’ll see an alert “Joined room: [room-code]”
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L617-L620)
-. The top bar will also update the status pill indicator to show that you’re online (it toggles from “OFFLINE” to “ONLINE”) and will show your chosen player name (P1, P2, or your custom name).
+It works like a **turn-based snapshot sync**:
 
-Your opponent (or collaborators) should perform the same steps: they launch MSS:84 on their device, click UPLINK, enter the exact same room code, and enter their name. When they join, you won’t immediately see their units or anything – because initially each of you has your own local state. This is where Transmit comes in.
+- You both join the same **room code**
+- One player hits **Transmit** to send the entire game state
+- The other player’s board updates to match
 
-Transmitting Game State: After both sides are in the room, decide who will set up the initial scenario. Usually one person hosts the game (perhaps one person created the map and added units). That person will then send the game state to the other. To do this, press the TRANSMIT button on the top bar. “Transmit” takes your entire current game (map, mechs, all their statuses) and uploads it to the shared room, where it will then apply to the other player’s app almost instantly
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L63-L67)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L141-L148)
-. In practical terms, when you hit Transmit, your opponent will suddenly see the map you built, all the mechs you placed, etc., appear on their side exactly as you have them.
+Think “play-by-email,” but live on an interactive tabletop.
 
-From that point on, you are in sync. It’s important to coordinate turns now. Only one player should make changes at a time (to avoid both moving units at once and causing confusion or conflicts). A common way to play is like a play-by-email or “I-go/you-go”: one player (say Player 1) will move their units and conduct fire for the turn while Player 2 watches (over voice chat, perhaps). When Player 1 is done with their turn, they click Transmit. Now Player 2’s side receives those moves (their app updates the board state). The status pill in the top bar will show a brief message or highlight indicating it received a state from Player 1
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L631-L639)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L632-L640)
-. Now it’s Player 2’s turn – they move their mechs on their side. When finished, Player 2 hits Transmit, and Player 1’s side receives the update.
+---
 
-Effectively, each Transmit sends a snapshot of the entire game state. The app merges it in on the other side, replacing positions, updated sheet info, etc. The Transmit button can (and should) be used after each phase or turn to keep both players in lockstep
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L141-L148)
-. It’s up to you how often to transmit; at minimum, you’d do it after each player finishes their movement and attacks for the turn. Some players also transmit after rolling initiative, so both can see the turn order (since initiative rolls and highlights are part of the state). If using the record sheets during the shooting phase (marking damage), that will also sync on Transmit.
+## 1. Joining a Room
 
-Receiving Updates: When your opponent transmits, you don’t have to press anything – your app will automatically receive and apply the update. You will likely notice the map or tokens move as if ghost-operated. The status pill at the top will update to show who the last sender was and how long ago the snapshot was received. For example, it might display something like: ONLINE [3] : 5s : // P2, meaning you are online, 3 transmissions have happened from your side, last update was 5 seconds ago from player P2 (your opponent). If an update comes in within the last ~30 seconds, the pill might even glow green to indicate freshness. This indicator helps confirm that you got your opponent’s latest moves.
+![Join room dialog](images/wiki/net-join-room.png)
 
-Etiquette and Tips for Smooth Online Play:
+1. Click **UPLINK** on the top bar.  
+2. The first time this session, you’ll be prompted for:
+   - **Room Code** – a shared identifier
+   - **Your Name** – how you show up to others
 
-One Commander at a Time: Since both of you technically have full control of the board, it’s important not to move units at the same time. Decide on a turn structure. Typically, alternate phases – e.g., during your turn, the opponent shouldn’t touch anything (except maybe to open sheets and follow along), until you hit Transmit. The app does have an internal concept called “TurnLock” which can enforce a turn order by locking the interface for the non-active player, but it’s not very obvious on the UI – so the honor system works fine. Communicate over voice or chat to coordinate whose turn it is.
+### Room Code
 
-Use Distinct Names: When prompted for a name on joining the room, use different names or player labels from your opponent (like one uses “P1” and the other “P2”, or your actual names). These show up in the status banner and help avoid confusion. The player name is also stored so that if you send a snapshot, the opponent’s app can display “sender: [Name]” in a small banner – MSS:84 shows a brief on-screen confirmation of who sent the data
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L631-L639)
-. This is useful if, say, multiple spectators were in a room (though it’s generally for two players).
+- Can be **any text**, but unique is better.
+- The app suggests a friendly “three-word” style (e.g., `ember-orbit-fox`).
+- You can use something like `red-planet-axeman` if you prefer.
+- Not case sensitive.
 
-Sync Frequency: Transmitting after each turn (each player’s complete movement/fire resolution) is strongly recommended
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/README.md#L141-L148)
-. You can transmit more often if needed (it doesn’t hurt anything to send multiple times; the last send just overwrites state). If a lot is happening (say a really large battle), you might even transmit mid-turn after moving one lance, etc., but usually that’s not needed. Keep in mind the Transmit only sends the state one-way; there isn’t a continuous live sync (to avoid conflicts). So make sure to always Transmit at the end of your actions so the other side is up to date.
+Both players **must enter the exact same code**.
 
-Editing Sheets: One great feature of the network play is that not only positions but record sheet changes sync as well. For example, if you mark off armor on your side (after your opponent hits you), and then hit Transmit, your opponent’s app will update that mech’s sheet with the damage you recorded. That way both players have consistent info. This works best if only one of you edits a given sheet at a time. To avoid overlap, generally the owner of the mech should mark the damage on their sheet when they take a hit (then transmit), so it updates for the other. Or one person volunteers to be the “scribe” for all damage. Either approach works – just communicate who will do the bookkeeping.
+### Player Name
 
-Connection Issues: If for some reason a transmit fails (you get an alert that send failed, or the other doesn’t see changes), you can always try pressing Transmit again. As long as both are in the room, the code will keep trying. If one of you accidentally closes or refreshes the page, don’t panic – the game state on that side is saved locally. Have them re-open MSS:84, re-join the same room code, and then you (or they) transmit the last known good state to sync back up. It’s a good idea to periodically export the game to JSON as a backup in case a reconnect is needed.
+- Enter a short name/handle (e.g., `Adam`, `P1`, `ClanWarden`).
+- This name tags your transmissions and appears in the net status pill.
+- If left blank, MSS:84 will use a default.
 
-Multiple Participants: The room system can technically allow more than two people to join the same room code (e.g., spectators). However, it’s primarily designed for two-player use and the transmit is manual. Extra participants would all receive the transmitted state as well. If you do have a spectator, advise them not to touch the board. Only the designated players should move or transmit. Spectators would simply see updates when either player transmits.
+After you confirm:
 
-Voice Communication: The app doesn’t have built-in voice or chat. It’s highly recommended to be on a call (Discord, etc.) with your opponent. This makes coordinating when to transmit and discussing the game much easier (and more fun). You can call out “I’m done with my turn, transmitting now,” for instance.
+- You’ll see a message like `Joined room: red-planet-axeman`.
+- The network status pill in the top bar flips from **OFFLINE** to **ONLINE** and shows your name.
 
-Ending the Session: There’s no formal “leave room” button (aside from closing the page). If you’re finished playing, you can just close the browser or click Uplink again and maybe join a blank code to disconnect. The room data on the server isn’t sensitive – it’s just the last state. You might consider using somewhat unique room codes, though, not something guessable, so random people don’t stumble in (unlikely, as it’s not advertised).
+Your opponent repeats the same steps on their device. At this point, you’re sharing a room—but **your boards are still independent** until someone transmits.
 
-Sync Banner: After a Transmit, MSS:84 might show a small banner or popup confirming “Transmit Complete” or similar, and on the receiver’s side a banner “Sync received from [Name]”. These are just visual acknowledgments. Also, the net status pill on the top bar will update the count of sends and the time. A green light indicates recent activity (within 30 seconds)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L643-L651)
-. If it goes gray, it just means no new data in a while.
+---
 
-Overall, the online feature turns MSS:84 into a virtual tabletop, letting two players interact with the same map. While it’s not a fully simultaneous “live” sync (it won’t update until you press Transmit), in practice this keeps things orderly and is very bandwidth-light. It feels a bit like play-by-email but in real time with an interactive board – you take your turn, then send it. With good communication, it flows naturally.
+## 2. Transmitting Game State
 
-Enjoy your remote game and may your aim be true! Just don’t forget to hit Transmit at the end of your turn.
+![Transmit button and flow](images/wiki/net-transmit.png)  
+*One player builds the scenario, then Transmits to sync the other side.*
 
-(For any connectivity errors: ensure both players have a stable internet connection. If a room join fails, try a different room code – there’s no server browser, but it’s possible (though very rare) someone else randomly picked the same code at the same time. The alert on failure will let you know if join didn’t succeed.)
+Once everyone is in the room:
+
+1. Decide who is the **host** for the initial setup:
+   - Builds the map
+   - Adds mechs
+   - Sets sheets/initiative as needed
+2. The host clicks **TRANSMIT** on the top bar.
+
+Transmit sends a **full snapshot** of the current game:
+
+- Map, terrain, structures
+- All units and their positions
+- All record sheet data (damage, ammo, heat, etc.)
+- Initiative, labels, and other state
+
+On the receiving side:
+
+- The map and tokens update to match the sender.
+- A small banner confirms a sync was received from `[Name]`.
+- The status pill shows info like:  
+  `ONLINE [3] : 5s : // P2`  
+  Meaning: online, 3 sends from you, last update from P2, 5 seconds ago.
+
+From now on, you’re in step. The trick is **when** to transmit.
+
+---
+
+## 3. Turn Flow and Transmit Rhythm
+
+![Online turn flow diagram](images/wiki/net-turn-flow.png)
+
+Because both sides can technically move anything, it’s important to agree on a rhythm:
+
+- **One commander at a time** edits the board.
+- That player hits **Transmit** after their actions.
+- The other player waits, then takes their turn and transmits back.
+
+A common pattern:
+
+1. **Host (Player 1)**:
+   - Moves all units / resolves attacks.
+   - Updates sheets.
+   - Clicks **Transmit**.
+
+2. **Remote (Player 2)**:
+   - Watches the changes arrive.
+   - Executes their movement and attacks.
+   - Updates sheets.
+   - Clicks **Transmit**.
+
+Repeat this for each turn/phase.
+
+You can also:
+
+- **Transmit after Initiative** so both see the same turn order.
+- Transmit mid-turn in massive battles (e.g., after each lance) if you want a finer sync.
+
+There is an internal **TurnLock** concept in the code, but from the user side it’s mostly **honor system**: agree who’s “active” and stick to it.
+
+---
+
+## 4. Receiving Updates
+
+![Sync received banner](images/wiki/net-sync-received.png)
+
+When your opponent hits **Transmit**, you don’t have to do anything:
+
+- MSS:84 automatically downloads the snapshot.
+- Your tokens slide to new positions, sheets update, etc.
+- A small toast/banner appears:  
+  `Sync received from [Name]`.
+- The net status pill updates with:
+  - Total sends
+  - Time since last sync
+  - Last sender’s name
+- The pill will glow/green briefly when the update is fresh.
+
+If you don’t see changes when expected:
+
+- Ask your opponent if they actually clicked **Transmit**.
+- If needed, have them press Transmit again.
+
+---
+
+## 5. Sheet Sync and Damage Tracking
+
+![Remote sheet sync](images/wiki/net-sheet-sync.png)  
+*One side edits a sheet, then transmits so the other sees the same damage.*
+
+Transmit doesn’t just move tokens—it syncs **record sheets** too.
+
+Example pattern:
+
+- Player 1 hits Player 2’s mech.
+- **Owner** of that mech (you decide who) opens the sheet and applies damage:
+  - Update armor/internals
+  - Adjust ammo and heat
+- That player presses **Transmit**.
+- On the other side, the sheet for that mech updates to match.
+
+Best practices:
+
+- Let the **owner of the mech** mark their own damage and heat.
+- Or designate a single **“combat scribe”** to track all sheets.
+- Avoid both people editing the same sheet before a transmit; last snapshot wins.
+
+Because sheets are part of the snapshot, full game exports will also capture all ongoing damage and status.
+
+---
+
+## 6. Etiquette for Smooth Online Play
+
+![Two-player online etiquette](images/wiki/net-etiquette.png)
+
+A few simple habits make online play painless:
+
+### One Commander at a Time
+
+- Only one player should:
+  - Move units
+  - Edit sheets
+  - Change map state  
+  …until they Transmit.
+- Other players can:
+  - Look around
+  - Open sheets to view
+  - Use their local GATOR for math
+
+### Use Distinct Names
+
+- Use different player names (`P1`, `P2`, `Adam`, `Rival`) when joining.
+- These show up in:
+  - Status pill (last sender)
+  - Sync banners
+- It makes it obvious whose turn just resolved.
+
+### Transmit Often Enough
+
+- Minimum: once per **complete player turn** (movement + fire).
+- Optional: extra transmits:
+  - After initiative
+  - After big phases (e.g., volleys of fire)
+- More transmits don’t hurt—each one simply overwrites the last known state.
+
+---
+
+## 7. Connection Issues and Recovery
+
+If something goes sideways:
+
+- **Transmit fails?**  
+  - Try clicking **Transmit** again.
+  - Ensure your internet is up.
+
+- **Opponent doesn’t see your changes?**  
+  - Confirm they’re in the same room code.
+  - Ask them to reload MSS:84 and **rejoin** the room.
+  - Then you Transmit again to push the latest state.
+
+- **Browser closed or refresh?**  
+  - MSS:84 autosaves locally.
+  - Reopen the app, re-join the room, and someone Transmits to re-sync.
+
+It’s also smart to occasionally use the **top-bar Export** to save a backup JSON of the full game.
+
+---
+
+## 8. Multiple Participants and Spectators
+
+Technically, more than two clients can join the same room:
+
+- Extra people will receive any **Transmit** updates.
+- All of them **could** edit the board—so make sure only the real players do.
+
+If you want a spectator:
+
+- Have them join the room for a “live stream” of the battle.
+- Ask them not to move anything or transmit.
+- They’ll see the game update whenever the players sync.
+
+---
+
+## 9. Voice Chat and Coordination
+
+MSS:84 intentionally does **not** include built-in voice/text chat.  
+The expectation is:
+
+- You’ll be on **Discord**, a phone call, or another voice platform.
+- You’ll say things like:
+  - “I’m done with movement, transmitting now.”
+  - “Ready for your turn; go ahead and move and then sync.”
+
+The app handles the board; you handle the conversation.
+
+---
+
+## 10. Ending a Session
+
+There’s no special “exit room” button:
+
+- To stop, just **close the tab** or navigate away.
+- You can also join a different code in UPLINK if you want to “switch tables.”
+- The last snapshot for a room remains in the cloud, but it’s not publicly discoverable.
+
+When you come back to a long-running game:
+
+1. Open MSS:84.
+2. Join the **same room code**.
+3. Have one player **Transmit** the current save state (from local or an imported JSON).
+4. Resume play.
+
+---
+
+## 11. Summary
+
+- **UPLINK** connects you to a shared room via code + name.
+- **TRANSMIT** sends the full game snapshot: map, units, sheets.
+- Only one player should edit at a time; transmit at the end of your turn.
+- Record sheet changes travel with each snapshot.
+- Voice chat + UPLINK turns MSS:84 into a fully functional **remote BattleTech tabletop**.
+
+Once you’re comfortable with networking, you can reference:
+
+- **[[MSS:84 — Quick Reference Cheat Sheet]]** for a fast reminder of Uplink steps.
