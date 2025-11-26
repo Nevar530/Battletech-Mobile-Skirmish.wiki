@@ -1,6 +1,6 @@
 # Map Editor and Presets
 
-![Map Editor Overview](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/map-editor-overview.png)  
+![Map Editor Overview](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/terrain-tools.png)  
 *The Map panel open with Terrain, Height, Cover, and Structures tools.*
 
 Designing a battlefield is a core part of BattleTech, and MSS:84 gives you a complete in-app editor to build hex maps quickly and visually.  
@@ -12,7 +12,7 @@ This page covers every tool available.
 
 # 1. Terrain, Height & Cover Painting
 
-![Quick Paint Tools](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/map-quick-tools.png)  
+![Quick Paint Tools](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/quick-tools.png)  
 *Quick Paint section: terrain type, elevation, and cover level.*
 
 Every hex in MSS:84 has **three editable properties**:
@@ -39,7 +39,7 @@ Use the **Fill Terrain** button to cover the entire map with a single terrain ty
 
 ## B. Elevation Layer
 
-![Elevation Markers](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/map-elevation.png)  
+![Elevation Markers](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/elevation.png)  
 *Elevation numbers appear directly on hexes.*
 
 Elevation determines hills, rises, cliffs, and valleys.
@@ -58,7 +58,7 @@ Higher hexes can block visibility behind them. MSS:84 automatically calculates e
 
 ## C. Cover Layer
 
-![Cover Examples](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/map-cover-levels.png)  
+![Cover Examples](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/cover-levels.png)  
 *Light, Medium, and Heavy cover displayed on hexes.*
 
 Cover marks forests or vegetation:
@@ -74,7 +74,7 @@ Cover is a **visual reminder** for tabletop play.
 
 # 2. Quick Paint Mode
 
-![Quick Paint Panel](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/map-quick-paint.png)
+![Quick Paint Panel](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/quick-paint.png)
 
 Quick Paint allows you to set **Terrain + Height + Cover** all at once.
 
@@ -97,7 +97,7 @@ Resets a hex to default (flat, open terrain).
 
 # 3. Structures Layer
 
-![Structure Placement](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/map-structure-place.png)  
+![Structure Placement](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/structure-place.png)  
 *Selecting a building and placing it onto a hex.*
 
 MSS:84 includes a catalogue of placeable battlefield structures:
@@ -140,7 +140,7 @@ Structures snap to the hex center.
 
 # 4. Preset Battlefields
 
-![Preset List](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/map-presets.png)  
+![Preset List](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/presets.png)  
 *Preset map dropdown with Neoprene, River Valley, City Block, etc.*
 
 If you want a ready-to-play map:
@@ -158,7 +158,7 @@ Loading a preset **replaces your current map**.
 
 # 5. Grid Settings (Advanced)
 
-![Grid Settings](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/map-grid-settings.png)  
+![Grid Settings](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/grid-settings.png)  
 *Grid size and hex options.*
 
 You can change the shape and size of the battlefield:
@@ -174,7 +174,7 @@ After adjusting values:
 
 # 6. Overlays & Labels
 
-![Map Labels](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/map-overlays.png)
+![Map Labels](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/overlays.png)
 
 The editor shows:
 - Terrain abbreviations  
@@ -187,7 +187,7 @@ These overlays update automatically as you change hex properties.
 
 # 7. Undo / Redo
 
-![Undo Redo](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/map-undo-redo.png)
+![Undo Redo](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/map/undo-redo.png)
 
 During editing:
 - **Undo** reverses your last action  
