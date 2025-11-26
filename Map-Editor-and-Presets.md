@@ -1,48 +1,230 @@
-Map Making
+# Map Editor and Presets
 
-Designing the battlefield is a big part of BattleTech, and MSS:84 provides robust tools to create or modify your hex map. All map editing controls live in the Terrain Tools panel (open the left panel by clicking the “Map” button on the top bar). Here’s how to use the map-making features:
+![Map Editor Overview](images/wiki/map-editor-overview.png)  
+*The Map panel open with Terrain, Height, Cover, and Structures tools.*
 
-Terrain and Elevation Painting: You can “paint” each hex with a terrain type, an elevation height, and a cover level. Click on Terrain, Height, or Cover modes (the Quick Tools buttons) to toggle the editing mode, or use the combined Quick Paint section for setting specific values. For example, to raise or lower ground height: select the Height tool, then click on hexes to increase their level. To lower a hex’s elevation, you can right-click it (or use Ctrl+click depending on your platform) – the hint text indicates hotkeys: Left-click = Height, Right-click = Terrain, Ctrl+Left = Cover, Ctrl+Right = Clear in the quick mode
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L204-L212)
-. Terrain types include Grass, Water, Asphalt, etc., and cover can be None, Light, Medium, or Heavy (which represent things like light/heavy woods)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/script.js#L59-L67)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/script.js#L115-L119)
-.
+Designing a battlefield is a core part of BattleTech, and MSS:84 gives you a complete in-app editor to build hex maps quickly and visually.  
+All map-editing tools live inside the **MAP** panel (left sidebar). Use them to paint terrain, sculpt elevation, add cover, place structures, and load preset battlefields.
 
-Terrain Layer: Changes the ground surface of a hex (e.g., grass vs. water). Different terrain may just be cosmetic in the app (no movement cost enforcement) but serves as a visual cue. Choose a terrain from the dropdown and use Paint mode to apply it to hexes. You can also use Fill Terrain to fill the entire map with one terrain in one click, without altering heights or cover
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L280-L289)
-.
+This page covers every tool available.
 
-Elevation Layer: Each hex has a height level (ground level 0 by default). Use the Height tool to raise or lower hexes. Hill and valley hexes will display their height number as an overlay on the hex. Elevation affects line-of-sight calculations automatically – higher hexes can block LOS, and the app simulates “shadow” areas behind tall elevation changes.
+---
 
-Cover Layer: You can mark a hex as having Light, Medium, or Heavy cover (or none) to indicate forest or similar terrain that grants cover. Cover is shown by a small icon or ring on the hex (for example, a ring for woods). This is mainly a visual reminder; however, the GATOR attack calculator does allow you to include cover modifiers. Typically, Light cover = +1 defensive modifier, Heavy = +2, which you’d account for when using GATOR or resolving attacks.
+# 1. Terrain, Height & Cover Painting
 
-When using Quick Paint, you can set specific terrain, height, and cover values all at once, then click and drag on the map to paint those attributes onto multiple hexes quickly. For example, set Terrain = Water, Height = 0, Cover = None, click Paint, and drag across an area of the map to create a lake. If you want to sample what’s already on a hex, use Alt+Click on that hex to eyedropper its current settings
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L209-L216)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L230-L236)
-, then you can paint with those. The Clear tool will reset a hex to default (clearing any terrain/cover overrides back to baseline flat open terrain).
+![Quick Paint Tools](images/wiki/map-quick-tools.png)  
+*Quick Paint section: terrain type, elevation, and cover level.*
 
-Structures Layer: MSS:84 features a Structures module for placing fixed objects like buildings, walls, bridges, or other battlefield structures. In the Terrain Tools panel, scroll to the Structures section. Here you have a catalog of structure types and pieces (the lists are populated from an internal catalog). Select a Type (category of structure) and then a specific Structure from the second dropdown – for example, choose type “Building” and then a particular size of building. Click the Place button (it will highlight as active), then click on the map hex where you want to put that structure. The object will appear on the hex, snapped to the hex center. You can then drag it to reposition (if allowed) or rotate it. Use the rotate left/right buttons (↺ and ↻) or press Q/E while the structure is selected to rotate it in 60° increments
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L242-L250)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L275-L278)
-. If you need to delete a structure, select it (click on it so it’s highlighted) and click the 🗑 delete button in the panel – or click the delete button and then click the structure on the map.
+Every hex in MSS:84 has **three editable properties**:
+- **Terrain** (grass, water, asphalt, etc.)
+- **Elevation** (height level 0+)
+- **Cover** (None, Light, Medium, Heavy)
 
-Structures have a height property as well; for example, a building might count as 2 or 3 levels tall. This height is taken into account for line of sight blocking (a tall building will act like elevated terrain for LOS). Structures are saved as part of the map state (and included if you export a map preset JSON). They add a visual element of urban or objective-based combat to your maps. To stop placing structures, click the Select/Move tool for structures to exit placement mode.
+You can paint these individually or together.
 
-Preset Battlefields: If you don’t want to hand-craft a map, MSS:84 provides a number of ready-made battlefield layouts. In the Terrain Tools panel, find Preset Maps. The dropdown includes different map sizes (e.g., “Neoprene (31×17)” which is a standard full map sheet, or multi-maps like “Double Neoprene (62×17)” and “Four Paper (30×34)” for combining boards) as well as sample terrain setups: grasslands, river valley, crater field, ridge & stream, city block, etc. Selecting a preset from the list will instantly generate that map. For example, choosing Neoprene: City Block (31×17) will paint a city layout with streets and buildings on a 31x17 hex grid. Presets are a fast way to get playing, and you can modify them further after loading (the structures and terrain from presets can be edited).
+---
 
-Keep in mind that loading a preset will overwrite your current map design. If you want to start from scratch, you can always use the Clear Map button to wipe to a blank plain, or adjust the Grid Settings first (set your desired number of columns, rows, and hex size, then click Regenerate Grid to create a new empty grid)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L320-L328)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/index.html#L329-L337)
-. The default hex size (120px) corresponds roughly to 1.25″ hexes for scale – you can make them larger or smaller on screen as needed.
+## A. Terrain Layer
+Terrain changes the hex’s surface (grass, dirt, water, urban, etc.).
 
-Map Overlays and Labels: As you edit terrain, you might notice small text labels or markers on the hexes. The app can overlay indicators for terrain type, height level, and cover. For example, a hex of elevation 2 might show a tiny “2” on it, and a Heavy woods hex might show an “H3” (the app’s shorthand for heavy cover)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/script.js#L26-L34)
-[GitHub](https://github.com/Nevar530/Battletech-Mobile-Skirmish/blob/44b1b27be39ee5211d43cc855d0365a398272989/script.js#L115-L119)
-. These overlays update automatically as you edit and are there to help you see at a glance what each hex’s properties are. You can leave them on during play or ignore them if you find the map visually clear enough without labels.
+**To paint terrain:**
+1. Open **MAP → Terrain**  
+2. Select a terrain type  
+3. Click hexes or click-drag to paint an area  
 
-Undo/Redo: During map creation, if you make a mistake (paint the wrong hex, etc.), you can undo your last action using the Undo button in the top bar (or Ctrl+Z). Likewise, you can redo an undone action (Ctrl+Y). The app supports a history of edits, making it easy to revert changes if needed. Terrain painting, structure placement, and unit placement all count as actions that can be undone.
+**Fill Map:**  
+Use the **Fill Terrain** button to cover the entire map with a single terrain type without altering elevation or cover.
 
-Design your map to fit your scenario – whether it’s an open field, dense city, or rugged badlands, MSS:84 gives you the tools to recreate it. Once the battlefield is ready, you can focus on deploying and commanding your units.
+---
 
-Images: Map editing interface example – terrain paint tools and elevation indicators (see images/wiki/paint_tools.png and images/wiki/height_levels.png). Cover and Structures – e.g. a heavy woods hex with cover ring, and a placed building (images/wiki/cover_ring.png, images/wiki/structures.png). These show how the map overlays appear when editing.
+## B. Elevation Layer
+
+![Elevation Markers](images/wiki/map-elevation.png)  
+*Elevation numbers appear directly on hexes.*
+
+Elevation determines hills, rises, cliffs, and valleys.
+
+**To adjust height:**
+- Select **MAP → Height**
+- **Left-click** = raise height  
+- **Right-click** = lower height (or Ctrl+Left depending on platform)
+
+Hexes show their height as small numeric overlay markers.
+
+### Elevation affects Line of Sight  
+Higher hexes can block visibility behind them. MSS:84 automatically calculates elevation differences when using the LoS tool.
+
+---
+
+## C. Cover Layer
+
+![Cover Examples](images/wiki/map-cover-levels.png)  
+*Light, Medium, and Heavy cover displayed on hexes.*
+
+Cover marks forests or vegetation:
+- **Light**
+- **Medium**
+- **Heavy**
+
+Cover icons appear directly on the map (L/M/H indicators).
+
+Cover is a **visual reminder** for tabletop play.  
+When using GATOR, simply add the modifier based on the cover type.
+
+---
+
+# 2. Quick Paint Mode
+
+![Quick Paint Panel](images/wiki/map-quick-paint.png)
+
+Quick Paint allows you to set **Terrain + Height + Cover** all at once.
+
+1. Open **Quick Paint**
+2. Choose:
+   - Terrain type  
+   - Height level  
+   - Cover level  
+3. Click **Paint**
+4. Click or drag across the map
+
+### Eyedropper Tool
+- **Alt + Click** a hex to sample its terrain, height, and cover  
+- Quick Paint automatically loads those values
+
+### Clear Tool
+Resets a hex to default (flat, open terrain).
+
+---
+
+# 3. Structures Layer
+
+![Structure Placement](images/wiki/map-structure-place.png)  
+*Selecting a building and placing it onto a hex.*
+
+MSS:84 includes a catalogue of placeable battlefield structures:
+- Buildings  
+- Walls  
+- Gates  
+- Bridges  
+- Urban props  
+- Scenario objective pieces  
+
+These are defined in the app’s internal Structure Catalog.
+
+---
+
+## Placing Structures
+
+1. Open **MAP → Structures**
+2. Select a **Type**  
+3. Select a **Structure** within that category  
+4. Click **Place**  
+5. Click a hex on the map to drop the structure
+
+Structures snap to the hex center.
+
+---
+
+## Moving / Rotating / Deleting
+
+**To move:** click and drag the structure  
+
+**To rotate:**  
+- Click to select → use **↺ / ↻** buttons  
+- Or **Q / E** keys while a structure is selected
+
+**To delete:**  
+- Select the structure  
+- Press the **🗑 delete** button  
+- Or click Delete then click the structure
+
+---
+
+## Structure Height & LoS
+Many structures have a defined **height** (e.g., 2-story or 3-story).  
+This height is included in Line of Sight, letting buildings block fire realistically.
+
+Structures are included when:
+- Autosaving  
+- Exporting scenario JSON  
+- Loading presets
+
+---
+
+# 4. Preset Battlefields
+
+![Preset List](images/wiki/map-presets.png)  
+*Preset map dropdown with Neoprene, River Valley, City Block, etc.*
+
+If you want a ready-to-play map:
+
+1. Open **MAP → Preset Maps**
+2. Choose:
+   - Map size (Neoprene 31×17, Double 62×17, Four-Board 30×34)  
+   - Prebuilt terrain themes (City Block, River Valley, Crater Field, Badlands, Ridge & Stream, etc.)
+3. The selected map instantly loads into the editor.
+
+### Important
+Loading a preset **replaces your current map**.  
+Export first if you want to keep your previous work.
+
+---
+
+# 5. Grid Settings (Advanced)
+
+![Grid Settings](images/wiki/map-grid-settings.png)  
+*Grid size and hex options.*
+
+You can change the shape and size of the battlefield:
+
+- Columns (width)  
+- Rows (height)  
+- Hex size (default ~120px)
+
+After adjusting values:
+- Click **Regenerate Grid** to build a new blank battlefield
+
+Resetting the grid clears your map, so save first if needed.
+
+---
+
+# 6. Overlays & Labels
+
+![Map Labels](images/wiki/map-overlays.png)
+
+The editor shows:
+- Terrain abbreviations  
+- Height numbers  
+- Cover indicators  
+
+Use these while editing or leave them visible during play.
+
+These overlays update automatically as you change hex properties.
+
+---
+
+# 7. Undo / Redo
+
+![Undo Redo](images/wiki/map-undo-redo.png)
+
+During editing:
+- **Undo** reverses your last action (terrain paint, structures, height, etc.)
+- **Redo** reapplies an undone action
+
+Useful when sculpting large areas or correcting accidental paint strokes.
+
+---
+
+# 8. Creating a Battle Map – Workflow Example
+
+1. **Fill Terrain** → Grass  
+2. **Height Tool** → sculpt hills (e.g., Height 1–3)  
+3. **Cover Tool** → place Light/Heavy woods on slopes  
+4. **Structures** → add buildings or walls for objectives  
+5. **Presets** (optional) → load a theme and tweak it  
+6. **Export** if you want to reuse the map later
+
+Once the battlefield looks right, move on to deploying your units:
+
+➡️ **[[Unit Management]]**
+
