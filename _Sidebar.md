@@ -4,7 +4,7 @@
 
 [[Map Editor and Presets]]
 
-[[Mech and Token Management]]
+[[Unit Management]]
 
 [[Line of Sight & Ranging]]
 
