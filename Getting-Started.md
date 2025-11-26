@@ -1,6 +1,6 @@
 # Getting Started
 
-![MSS:84 startup screen](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-startup.png)  
+![MSS:84 startup screen](images/getting-started/first-launch.png)  
 *The MSS:84 interface on first load.*
 
 MSS:84 launches instantly in any modern browser with no installation or login.  
@@ -20,13 +20,13 @@ Open MSS:84 in your browser:
 - (Safari works, but Chrome/Firefox are recommended)
 
 Once loaded the first time, the app can be used **fully offline** thanks to a built-in service worker.  
-You’ll see the main hex map, left-side panels, and a top action bar.
+You’ll see the main hex map, side panels, and a top action bar.
 
 ---
 
 # 2. The Interface at a Glance
 
-![Interface callouts](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-ui-callouts.png)
+![Interface callouts](images/getting-started/panels-highlight.png)
 
 **Top Bar:**  
 - Import / Export  
@@ -58,6 +58,9 @@ You can always edit terrain or structures afterward.
 ---
 
 ### Option B — Build from Scratch
+
+![Grid and map settings](images/getting-started/grid-settings.png)
+
 If you prefer to make your own map:
 
 1. Click **MAP** in the sidebar.  
@@ -74,7 +77,7 @@ You can find full details in:
 
 # 4. Adding Units to the Map
 
-![Adding a mech](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-add-unit.png)
+![Adding a mech](images/getting-started/add-mech.png)
 
 There are two ways to add mechs.
 
@@ -83,7 +86,7 @@ There are two ways to add mechs.
 ### A) Add Units Manually
 
 1. Open the **MECH** tab.  
-2. Click **Add Mech**.  
+2. Find the **Add Mech** section.  
 3. Enter:
    - Mech name/model  
    - Pilot name  
@@ -101,7 +104,6 @@ Great for quick skirmishes or house rules.
 2. Click **Import Lance**.  
 3. Select a `.json` file exported from:
    - TRS:80  
-   - Flechs  
    - MSS:84 itself  
 4. All mechs appear instantly with:
    - Armor  
@@ -120,12 +122,10 @@ More details here:
 
 # 5. Moving Units
 
-![Dragging a mech](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-move-unit.png)
-
 Movement is simple — just drag your mech token onto any hex.
 
 - You can reposition freely to match your tabletop rules.
-- Facing can be adjusted using the rotate controls on the unit.
+- Facing can be adjusted using the rotate controls on the unit (Q/E keys or on-token buttons).
 
 MSS:84 does not enforce movement legality; you play the game as written, and the app handles tracking/visualization.
 
@@ -133,14 +133,12 @@ MSS:84 does not enforce movement legality; you play the game as written, and the
 
 # 6. Opening and Using Record Sheets
 
-![Record sheet open](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-sheet.png)
-
 Every mech token has a **sheet** built in.
 
 To open:
 - Double-click a unit  
 **or**  
-- Select the unit → open **SHEET** tab
+- Select the unit → open the **SHEET** tab
 
 Record sheets track:
 - Armor & internals  
@@ -157,6 +155,8 @@ Full details:
 ---
 
 # 7. Saving and Loading Games
+
+![Import / Export controls](images/getting-started/import-export.png)
 
 MSS:84 saves your battlefield automatically in local storage.
 
@@ -180,8 +180,6 @@ Great for campaigns or pausing mid-game.
 
 # 8. Your First Combat Roll
 
-![Opening GATOR](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-gator.png)
-
 Open **GATOR** in the sidebar.
 
 1. Set Gunnery  
@@ -204,8 +202,6 @@ Combat details are in:
 ---
 
 # 9. Playing With a Friend (Online)
-
-![Uplink](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/getting-started-uplink.png)
 
 To sync two devices:
 
