@@ -1,77 +1,143 @@
-Welcome to Battletech Mobile Skirmish Wiki
+# MSS:84 — Mobile Skirmish System
+*A ComStar Field Operations Approved Interface*  
+*(Revision 84-MSS / Tactical Deployment Layer)*
 
-Battletech Mobile Skirmish is a browser-based hex map and skirmish tool designed for quick BattleTech games without the need for physical maps, dice, or minis. Just open the link, load your mechs and maps, and start playing.
+![MSS84 Main Interface](images/mss84-main-ui.png)  
+*Placeholder — main UI overview screenshot*
 
-![BATTLETECH](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/skirmish_in_progress.png)
+---
 
-## [![Play on GitHub Pages](https://img.shields.io/badge/Play%20Now-GitHub%20Pages-brightgreen?style=for-the-badge)](https://nevar530.github.io/Battletech-Mobile-Skirmish/)
+## What Is MSS:84?
+**MSS:84 (Mobile Skirmish System)** is a browser-based BattleTech tactical interface designed for fast, clean, table-ready skirmishes.  
+No installs. No accounts. No fuss.
 
-# ✨ Features
-## 🎲 Hex Grid Engine
+If you can open a webpage, you can run a battle.
 
-Adjustable grid size, hex dimensions, and map presets.
+MSS:84 provides:
+- A **hex-grid battle map** with full terrain editing  
+- **Token-based units** with facing, movement, and team colors  
+- **Integrated digital record sheets**  
+- **GATOR attack console** for automated hit rolls  
+- **Local or online multiplayer** via Firebase Uplink  
+- **TRS:80 integration** for instantly importing your lances  
 
-Terrain, height, and cover tools for building maps quickly.
+Everything persists locally — meaning if you refresh or close the browser, your battlefield is still there when you return.
 
-Import/export support for custom maps.
-➡️ See [[Map Editor Guide]]
+---
 
-## ⚔️ Mech & Pilot Management
+## Core Features
+### **⚙ Tactical Map Editor**
+Build a battlefield from scratch or load a preset:
+- Terrain types (grass, water, asphalt, rubble)
+- Elevation layers
+- Cover (woods)
+- Structures and objectives
+- Neoprene & paper map templates  
+- Full undo/redo
 
-Add mechs with custom names, pilots, and team colors.
+![Map Editor](images/map-editor-overview.png)  
+*Placeholder — map tools panel open*
 
-Flechs Sheets integration for tracking mech stats and damage.
+---
 
-Import/export mech data for use across sessions.
-➡️ See [[Mech and Token Management]]
+### **🤖 Unit Tokens & Lance Deployment**
+Add units manually or import directly from **TRS:80**:
+- Auto-loaded mech data (model, pilot, skills, armor)
+- Facing & rotation controls  
+- Team color assignment  
+- Drag-and-drop placement  
 
-## 🌐 Online Play
+A full Mech Roster keeps everything organized.
 
-Share room codes for multiplayer sessions.
+![Mech Tokens](images/unit-tokens-example.png)  
+*Placeholder — units deployed on map*
 
-Built-in initiative tracker and dice roller.
+---
 
-No downloads required — works directly in the browser.
-➡️ See [[Online Play]]
+### **📄 Digital Record Sheets**
+Every mech has a built-in record sheet:
+- Armor & internal structure  
+- Heat scale  
+- Ammo tracking  
+- Critical hits  
+- Pilot injuries  
+- Always saved, always up to date
 
-## 📦 Open Source & Extensible
+No more paper sheets.  
+No lost pencil marks.
 
-Create and share map presets, rosters, or custom scenarios.
+---
 
-GitHub issues and discussions welcome for bugs, ideas, or contributions.
-➡️ See [[Configuration and Customization]] and [[Development & Architecture]]
+### **🎯 GATOR Combat Console**
+The GATOR module handles:
+- To-hit calculation  
+- Movement modifiers  
+- Terrain modifiers  
+- Attack rolls  
+- Hit location  
+- Cluster hits  
+- Crit checks  
 
-## 🚀 Getting Started
+Perfect for remote games or fast skirmishes.
 
-Open the app: [Play Now](https://nevar530.github.io/Battletech-Mobile-Skirmish/?utm_source=chatgpt.com)
+![GATOR Console](images/gator-console.png)  
+*Placeholder — GATOR visible with example attack*
 
-Create or load a map using presets or import a JSON file.
+---
 
-Add your mechs & pilots to the board.
+### **🌐 Networking / Firebase Uplink**
+Want remote multiplayer?  
+MSS:84 uses simple room codes — no logins, no hosting, no IP addresses.
 
-Share your room code with others (for online play).
+- Enter a shared code  
+- One player transmits the battlefield  
+- Both instances sync  
+- Continue transmitting as turns progress  
 
-Start your skirmish!
+Lightweight, stable, and easy to use.
 
-➡️ For step-by-step examples, see [[Getting Started]] and [[Quick Start Guide]].
+---
 
-## 🛠 Contributing
+## Who Is This For?
+MSS:84 is designed for:
+- **Players running tabletop games**, both in-person and remote  
+- **Newcomers** who just want to move units and track damage easily  
+- **Veterans** who prefer not to juggle paper sheets  
+- **Parents introducing BattleTech to their kids**  
+- **Anyone wanting a clean, fast tool** without feeling like they’re taking a class
 
-Have an idea for improvement? Found a bug?
+You don’t need to know code.  
+You don’t need to know GitHub.  
+Just load the page and play.
 
-Open an issue in [GitHub Issues](https://github.com/Nevar530/Battletech-Mobile-Skirmish/issues)
-.
+---
 
-Share feedback or suggest new features.
+## Where to Go Next
+**→ [Getting Started](Getting-Started)**  
+Learn how to load the app, pan the map, deploy mechs, and import from TRS:80.
 
-Contributions (map presets, UI improvements, documentation) are welcome.
-➡️ See [[Contributing & Roadmap]]
+**→ [Map Editor & Presets](Map-Editor-and-Presets)**  
+Everything about terrain, structures, and building maps.
 
-## 🔗 Resources
+**→ [Unit Management](Unit-Management)**  
+Adding mechs, rotations, switching teams, tracking armor & heat.
 
-Flechs Sheets
- – Integrated record sheets.
+**→ [Combat Systems & GATOR](Combat-Systems-and-GATOR)**  
+Attack rolls, modifiers, heat rules, and digital record sheets.
 
-BattleTech Master Unit List
- – Official unit database.
-➡️ More in [[Credits and License]].
+**→ [Networking / Online Play](Networking-and-Uplink)**  
+How to play remotely using Firebase Uplink.
+
+---
+
+## Image Checklist (Page 1)
+Save these when creating screenshots:
+- `images/mss84-main-ui.png` — Full UI with map + panels  
+- `images/map-editor-overview.png` — Map tools panel open  
+- `images/unit-tokens-example.png` — Several mechs on the map  
+- `images/gator-console.png` — GATOR console active  
+
+---
+
+*This interface has been cleared for field use by ComStar Technical Division.*  
+*Unauthorized distribution to the Draconis Combine is… discouraged.*
