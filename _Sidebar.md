@@ -6,7 +6,7 @@
 
 [[Unit Management]]
 
-[[Line of Sight & Ranging]]
+[[Combat Systems & GATOR]]
 
 [[Online Play]]
 
