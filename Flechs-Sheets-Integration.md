@@ -1,6 +1,6 @@
 # Flechs Sheets Integration
 
-![Flechs dock panels](images/wiki/flechs-docks.png)  
+![Flechs dock panels](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/flechs/blank-embed.png)  
 *Left = P1 dock open. Right = P2 dock open. Flechs Sheets embedded inside MSS:84.*
 
 Some players prefer the **classic, paper-style BattleTech record sheets**—the kind with armor bubbles, internal structures, and crit boxes laid out just like the printed TRO sheets.
@@ -13,7 +13,7 @@ This feature lets you keep full-sized Flechs sheets **docked inside MSS:84**, tu
 
 ## 1. Opening Flechs Panels (P1 / P2)
 
-![Flechs buttons in the Mech panel](images/wiki/flechs-buttons.png)
+![Flechs buttons in the Mech panel](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/flechs/open-button.png)
 
 In the **Mechs & Utilities** panel (right-side):
 
@@ -42,7 +42,6 @@ This layout is great for scenarios like:
 
 ## 2. The Dock Header: Home / Open / Close
 
-![Flechs header controls](images/wiki/flechs-header.png)
 
 Each Flechs dock includes these controls:
 
@@ -67,7 +66,7 @@ You can always reopen the dock by pressing **P1** or **P2** again.
 
 ## 3. Using Flechs Sheets Inside MSS:84
 
-![A loaded Flechs sheet inside the dock](images/wiki/flechs-loaded.png)
+
 
 Once Flechs loads inside the docking panel, it works just like using it directly on the site:
 
@@ -126,7 +125,7 @@ Think of Flechs as your **paper clipboard**, while MSS:84 is the active game eng
 
 ## 5. Troubleshooting: Blank Panels or Blocked Embeds
 
-![Blank embed message](images/wiki/flechs-blank.png)
+
 
 Some browsers (especially Chrome hardened builds) will block external sites from loading inside an iframe.
 
@@ -148,7 +147,7 @@ There is no workaround if the browser enforces the block—this depends entirely
 
 ## 6. Layout & Screen Management
 
-![Dual Flechs panels with map centered](images/wiki/flechs-both-panels.png)
+
 
 You can:
 
