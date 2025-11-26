@@ -1,4 +1,4 @@
-# Map Editor & Presets
+# Map Editor and Presets
 *A ComStar-certified terrain fabrication interface for battlefield deployment.*
 
 ![Map Editor Panel](images/map-editor-panel.png)  
