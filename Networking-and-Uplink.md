@@ -1,6 +1,6 @@
 # Networking and Uplink
 
-![Uplink panel and status](images/wiki/net-uplink-panel.png)  
+![Uplink panel and status](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/uplink/transmit-button.png)  
 *The UPLINK dialog with room code, player name, and status pill.*
 
 MSS:84 includes a built-in **Firebase Uplink** system so you can play BattleTech remotely with a friend—no server setup, no accounts, just a shared room code.
@@ -17,7 +17,7 @@ Think “play-by-email,” but live on an interactive tabletop.
 
 ## 1. Joining a Room
 
-![Join room dialog](images/wiki/net-join-room.png)
+![Join room dialog](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/uplink/join-room.png)
 
 1. Click **UPLINK** on the top bar.  
 2. The first time this session, you’ll be prompted for:
@@ -50,7 +50,7 @@ Your opponent repeats the same steps on their device. At this point, you’re sh
 
 ## 2. Transmitting Game State
 
-![Transmit button and flow](images/wiki/net-transmit.png)  
+![Transmit button and flow](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/uplink/transmit-button.png)  
 *One player builds the scenario, then Transmits to sync the other side.*
 
 Once everyone is in the room:
@@ -82,7 +82,7 @@ From now on, you’re in step. The trick is **when** to transmit.
 
 ## 3. Turn Flow and Transmit Rhythm
 
-![Online turn flow diagram](images/wiki/net-turn-flow.png)
+![Online turn flow diagram](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/uplink/status-pill.png)
 
 Because both sides can technically move anything, it’s important to agree on a rhythm:
 
@@ -116,7 +116,7 @@ There is an internal **TurnLock** concept in the code, but from the user side it
 
 ## 4. Receiving Updates
 
-![Sync received banner](images/wiki/net-sync-received.png)
+![Sync received banner](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/uplink/recieve-banner.png)
 
 When your opponent hits **Transmit**, you don’t have to do anything:
 
@@ -139,8 +139,8 @@ If you don’t see changes when expected:
 
 ## 5. Sheet Sync and Damage Tracking
 
-![Remote sheet sync](images/wiki/net-sheet-sync.png)  
-*One side edits a sheet, then transmits so the other sees the same damage.*
+![Chat](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/uplink/sync-indicator.png)  
+*Chat interface.*
 
 Transmit doesn’t just move tokens—it syncs **record sheets** too.
 
@@ -165,7 +165,7 @@ Because sheets are part of the snapshot, full game exports will also capture all
 
 ## 6. Etiquette for Smooth Online Play
 
-![Two-player online etiquette](images/wiki/net-etiquette.png)
+![Two-player online etiquette](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/wiki/net-etiquette.png)
 
 A few simple habits make online play painless:
 
