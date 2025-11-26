@@ -12,7 +12,7 @@
 
 [[Flechs Sheets Integration]]
 
-[[Saving and Loading]]
+[[Digital Record Sheets]]
 
 [[Configuration and Customization]]
 
