@@ -190,7 +190,7 @@ After you confirm a hit, switch to the **Damage** tab.
 
 ## 6. Damage Tab – Location, Crits, and Missiles
 
-![Damage / Hit Resolution tab](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/gator/missles.png)  
+![Damage / Hit Resolution tab](https://raw.githubusercontent.com/Nevar530/Battletech-Mobile-Skirmish/main/images/gator/missiles.png)  
 *Hit location, crits, and missile clustering all in one place.*
 
 The **Damage** tab guides you through what happens after a hit.
